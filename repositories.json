@@ -1,9 +1,9 @@
 {
   "name": "Repository Catalog",
   "schema_version": 2,
-  "generated_at": "2026-11-28T19:38:37+00:00",
+  "generated_at": "2026-11-28T20:07:25+00:00",
   "source": "https://raw.githubusercontent.com/nexgen999/PS5-Repository-List/main/json/repos-database.json",
-  "count": 682,
+  "count": 683,
   "payload_count": 379,
   "icons_url": "https://theeteempire.github.io/repository-catalog/icons.json",
   "repositories": [
@@ -1011,7 +1011,7 @@
       "payload_filename": "ShadowMountPlus_1.7beta12.elf",
       "payload_url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "github_stars": 1560,
+      "github_stars": 1561,
       "open_issues_count": 49,
       "repository_updated_at": "2026-11-14T11:44:50Z",
       "last_update_days": 20,
@@ -1188,7 +1188,7 @@
       "payload_filename": "kstuff-lite_v1.11.elf",
       "payload_url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-lite_v1.11.elf",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
-      "github_stars": 1054,
+      "github_stars": 1055,
       "open_issues_count": 29,
       "repository_updated_at": "2026-10-20T03:10:21Z",
       "last_update_days": 69,
@@ -1974,8 +1974,8 @@
       "payload_url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
       "checksum": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4",
       "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346",
-      "github_stars": 856,
-      "open_issues_count": 15,
+      "github_stars": 857,
+      "open_issues_count": 12,
       "repository_updated_at": "2026-11-28T19:25:40Z",
       "last_update_days": 40,
       "last_update_months": 1.3
@@ -1993,7 +1993,7 @@
       "payload_filename": "PKG-Manager_v1.5.1.elf",
       "payload_url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PKG-Manager_v1.5.1.elf",
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
-      "github_stars": 287,
+      "github_stars": 286,
       "open_issues_count": 13,
       "repository_updated_at": "2026-10-10T15:38:09Z",
       "last_update_days": 49,
@@ -2411,7 +2411,7 @@
       "version": "v1.2.9",
       "last_update": "2026-10-04",
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
-      "github_stars": 232,
+      "github_stars": 233,
       "open_issues_count": 18,
       "repository_updated_at": "2026-10-05T20:26:33Z",
       "last_update_days": 55,
@@ -2424,7 +2424,7 @@
       "category": "Repositories",
       "author": "Loopayeh",
       "icon_key": "e60c377145819cea04c9ac2b8a128a6178e3d8de99527b298b4394f2cafdb717",
-      "github_stars": 301,
+      "github_stars": 303,
       "open_issues_count": 7,
       "repository_updated_at": "2026-11-26T06:58:08Z"
     },
@@ -2466,7 +2466,7 @@
       "author": "LoZazaMastro",
       "icon_key": "16adfdeb6f80ae1e08b2ea043447d8fd38991acbd9b8d62e723072a686cc928f",
       "github_stars": 9,
-      "open_issues_count": 4,
+      "open_issues_count": 5,
       "repository_updated_at": "2026-11-02T23:12:05Z"
     },
     {
@@ -3092,7 +3092,7 @@
       "icon_key": "e97910fcda346d6035f622df04b24b074eaa8f77ba7026cfc7cbb8cd86e73db4",
       "github_stars": 135,
       "open_issues_count": 11,
-      "repository_updated_at": "2026-11-28T19:28:07Z"
+      "repository_updated_at": "2026-11-28T20:04:02Z"
     },
     {
       "name": "PS5-Custom-Tool-Manager-",
@@ -3178,7 +3178,7 @@
       "payload_filename": "ProsperoMgr.elf",
       "payload_url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
-      "github_stars": 394,
+      "github_stars": 395,
       "open_issues_count": 9,
       "repository_updated_at": "2026-11-15T07:35:20Z",
       "last_update_days": 13,
@@ -3385,7 +3385,7 @@
       "category": "Repositories",
       "author": "owendswang",
       "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66",
-      "github_stars": 171,
+      "github_stars": 172,
       "open_issues_count": 4,
       "repository_updated_at": "2026-11-23T02:50:41Z"
     },
@@ -3450,9 +3450,9 @@
       "payload_filename": "ps5upload_v12.6.46.elf",
       "payload_url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v12.6.46.elf",
       "checksum": "d762e1e3c65f36ed2d1cacce129a612c4777755684560b600a1e216dd445813a",
-      "github_stars": 1477,
+      "github_stars": 1478,
       "open_issues_count": 10,
-      "repository_updated_at": "2026-11-28T19:22:34Z",
+      "repository_updated_at": "2026-11-28T19:55:27Z",
       "last_update_days": 0,
       "last_update_months": 0.0
     },
@@ -4447,7 +4447,7 @@
       "checksum": "b1b57f9ea13b376acaabf3d1763bfdd5e70ade04c91573e4759b0693f192fa4c",
       "github_stars": 9,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-11-28T18:14:32Z",
+      "repository_updated_at": "2026-11-28T19:47:41Z",
       "last_update_days": 0,
       "last_update_months": 0.0
     },
@@ -4621,7 +4621,7 @@
       "package_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-171/PS5SX2-vk-285-171.zip",
       "package_checksum": "226ac24866f0b94566c0680c3b99c0d5abfe8030723f5b28dae20af039c76963",
       "icon_key": "d0a7f39eb7358467810576d04c649cbc527234a0c059d43cba04952a79bb0ef0",
-      "github_stars": 1708,
+      "github_stars": 1709,
       "open_issues_count": 33,
       "repository_updated_at": "2026-11-27T01:35:40Z",
       "last_update_days": 4,
@@ -6351,7 +6351,7 @@
       "icon_key": "d79c12c60c46c92e610c3b4d2631c2fc9c9cb0c9946cd92a4a14154d35d5f503",
       "github_stars": 3,
       "open_issues_count": 1,
-      "repository_updated_at": "2026-11-17T06:51:44Z"
+      "repository_updated_at": "2026-11-28T19:54:06Z"
     },
     {
       "name": "iwbtg-remastered-tribute-edition",
@@ -6896,7 +6896,7 @@
       "category": "System & Jailbreak",
       "author": "lvndry",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 92,
+      "github_stars": 93,
       "open_issues_count": 8,
       "repository_updated_at": "2026-10-23T06:12:25Z"
     },
@@ -7608,7 +7608,7 @@
       "payload_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
       "checksum": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 525,
+      "github_stars": 528,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-28T16:52:04Z",
       "last_update_days": 0,
@@ -7627,8 +7627,8 @@
       "payload_url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.5/vi-patch.elf",
       "checksum": "137b5a337ad99c631f842c3122b4545651ec1f221d2c049e114334015587c249",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 639,
-      "open_issues_count": 34,
+      "github_stars": 642,
+      "open_issues_count": 35,
       "repository_updated_at": "2026-11-28T05:28:09Z",
       "last_update_days": 0,
       "last_update_months": 0.0
@@ -7646,11 +7646,37 @@
       "payload_url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
       "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
       "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62",
-      "github_stars": 411,
+      "github_stars": 413,
       "open_issues_count": 5,
       "repository_updated_at": "2026-10-11T03:33:58Z",
       "last_update_days": 48,
       "last_update_months": 1.6
+    },
+    {
+      "name": "DriveManager",
+      "description": "DriveManager is a standalone PS5 homebrew app for browsing NTFS USB drives and streaming .pkg files to the system installer. Its controller-driven UI features an artwork-rich Home screen, grid and list library views, a file browser, a reorderable job queue, storage usage reports, and byte-for-byte copy verification.",
+      "repository_url": "https://github.com/jamiewarner740/DriveManager",
+      "category": "PS5 Auto-discovered",
+      "author": "jamiewarner740",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-28",
+      "icon_key": "8c3368d3e56745d3c4733e5faa4c73db1562f180733f56ec10f0b957311b6b4f",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-28T19:36:16Z"
+    },
+    {
+      "name": "mis-payloads-ps5 — cacharrearconjuan",
+      "description": "Automatically discovered PS5-related GitHub repository.",
+      "repository_url": "https://github.com/cacharrearconjuan/mis-payloads-ps5",
+      "category": "PS5 Auto-discovered",
+      "author": "cacharrearconjuan",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-28",
+      "icon_key": "f34bd895720b9fd6c1a8a512ff79826b2b9a0921ad61be80921ae591498a7f78",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-28T18:46:10Z"
     },
     {
       "name": "PSSaveCloud",
@@ -7705,7 +7731,7 @@
       "icon_key": "7dabf598c3017031f74fea95650ca2e7f36070d677e0dc430bb46c35670da2ee",
       "github_stars": 1,
       "open_issues_count": 1,
-      "repository_updated_at": "2026-11-28T19:26:52Z"
+      "repository_updated_at": "2026-11-28T19:53:12Z"
     },
     {
       "name": "Botty-Plus",
@@ -7750,7 +7776,7 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-28",
       "icon_key": "8fb8f6c78d4cb7f6d88048be1b2f0c0f2126f5eeecc0010ba69eef4989b84b38",
-      "github_stars": 13,
+      "github_stars": 14,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-28T17:38:03Z"
     },
@@ -7854,19 +7880,6 @@
       "repository_updated_at": "2026-11-28T16:44:41Z"
     },
     {
-      "name": "mis-payloads-ps5 — cacharrearconjuan",
-      "description": "Automatically discovered PS5-related GitHub repository.",
-      "repository_url": "https://github.com/cacharrearconjuan/mis-payloads-ps5",
-      "category": "PS5 Auto-discovered",
-      "author": "cacharrearconjuan",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-28",
-      "icon_key": "f34bd895720b9fd6c1a8a512ff79826b2b9a0921ad61be80921ae591498a7f78",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-11-28T18:46:10Z"
-    },
-    {
       "name": "PS5PayloadManagerUpdater",
       "description": "PS5 Payloads automatically updated from different repos",
       "repository_url": "https://github.com/sHarK-ps/PS5PayloadManagerUpdater",
@@ -7893,17 +7906,17 @@
       "repository_updated_at": "2026-11-28T16:24:08Z"
     },
     {
-      "name": "ps5-homebrew-catalog",
-      "description": "https://discord.gg/Drx8tsqq3B - https://ProsperoStore.net",
-      "repository_url": "https://github.com/darkxex/ps5-homebrew-catalog",
+      "name": "FuckDLPSGame-Store",
+      "description": "FuckDLPSGame Store",
+      "repository_url": "https://github.com/ProsperoApps/FuckDLPSGame-Store",
       "category": "PS5 Auto-discovered",
-      "author": "darkxex",
+      "author": "ProsperoApps",
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-28",
-      "icon_key": "79d3d3953daa4dddf13920c802671fb2aa8b24cf0efd9de263eb82f85b8e8354",
-      "github_stars": 81,
-      "open_issues_count": 2,
-      "repository_updated_at": "2026-11-28T19:22:48Z"
+      "icon_key": "3bdae17aa6a23c91b3e074bd738c113d2e0576971b97cc0541001554c2ecd7f6",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-28T19:50:39Z"
     },
     {
       "name": "PX360",
@@ -7930,6 +7943,19 @@
       "github_stars": 199,
       "open_issues_count": 5,
       "repository_updated_at": "2026-11-28T17:20:26Z"
+    },
+    {
+      "name": "ps5-homebrew-catalog",
+      "description": "https://discord.gg/Drx8tsqq3B - https://ProsperoStore.net",
+      "repository_url": "https://github.com/darkxex/ps5-homebrew-catalog",
+      "category": "PS5 Auto-discovered",
+      "author": "darkxex",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-28",
+      "icon_key": "79d3d3953daa4dddf13920c802671fb2aa8b24cf0efd9de263eb82f85b8e8354",
+      "github_stars": 81,
+      "open_issues_count": 1,
+      "repository_updated_at": "2026-11-28T19:53:31Z"
     },
     {
       "name": "HYPERHEN — Mantidoysterplant690",
@@ -8005,45 +8031,6 @@
       "repository_updated_at": "2026-11-28T12:46:18Z"
     },
     {
-      "name": "PSVitaHub — gt5juanpiquer-star",
-      "description": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
-      "repository_url": "https://github.com/gt5juanpiquer-star/PSVitaHub",
-      "category": "PS5 Auto-discovered",
-      "author": "gt5juanpiquer-star",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-28",
-      "icon_key": "ec51e1bf331d5b8c5b06cf239dfeabbd2359525af5ca547a95c555b0a846c998",
-      "github_stars": 6,
-      "open_issues_count": 1,
-      "repository_updated_at": "2026-11-28T12:20:16Z"
-    },
-    {
-      "name": "PSVitaHub — Juanpimou",
-      "description": "PS Vita Hub — Modern PS5-inspired Homebrew & Store Client for PlayStation Vita",
-      "repository_url": "https://github.com/Juanpimou/PSVitaHub",
-      "category": "PS5 Auto-discovered",
-      "author": "Juanpimou",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-28",
-      "icon_key": "8adc07d8861c0dbd618a29febf8b6fd9a83d2e304c171a82ec94f4fd7dda96a2",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-11-28T12:20:11Z"
-    },
-    {
-      "name": "ps5-hwcon-plugin",
-      "description": "Decky Loader plugin for PS5 Linux hardware control.",
-      "repository_url": "https://github.com/NotHavocc/ps5-hwcon-plugin",
-      "category": "PS5 Auto-discovered",
-      "author": "NotHavocc",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-28",
-      "icon_key": "68c1c3880ac3361dae9d8f56b1021178fd8e75619e28ca5fe40dbb88187dd477",
-      "github_stars": 19,
-      "open_issues_count": 2,
-      "repository_updated_at": "2026-11-28T11:57:00Z"
-    },
-    {
       "name": "zstd-catalog",
       "description": "Catalogo comunitario del grupo \"PS5 jailbreak 1.xx 14.10 en español\"",
       "repository_url": "https://github.com/FrancoVoid9/zstd-catalog",
@@ -8071,7 +8058,7 @@
       "version": "v1.0.0",
       "last_update": "2026-11-28",
       "checksum": "c484a534990ea19c7cc3231255b8329779bc688e1616a5eeb284287c31b591ac",
-      "github_stars": 5,
+      "github_stars": 7,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-28T13:35:15Z",
       "last_update_days": 0,
@@ -8099,8 +8086,8 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-28",
       "icon_key": "38fd12a2f2ac56433007454033b671459ccc75981edc1b85d9c10f69a1d8969d",
-      "github_stars": 22,
-      "open_issues_count": 1,
+      "github_stars": 23,
+      "open_issues_count": 2,
       "repository_updated_at": "2026-11-28T12:33:33Z"
     },
     {
@@ -8234,6 +8221,19 @@
       "repository_updated_at": "2026-11-28T08:28:03Z"
     },
     {
+      "name": "vice-mod-menu-ps5",
+      "description": "Miami-Vice-themed C++ ELF mod menu & overlay for GTA VI (PPSA38500) on PS5 FW 12.20 — featuring a 254-vehicle spawner, weather & time controls, VI-Patch integration (60 FPS, Close Game Fix, Weather Fix), and persistent JSON config.",
+      "repository_url": "https://github.com/Kuroosh/vice-mod-menu-ps5",
+      "category": "PS5 Auto-discovered",
+      "author": "Kuroosh",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-28",
+      "icon_key": "3cefa24b91cdaefe1b49529b05a776a1dd4cffe6cffcf3ae7ce28b78da8bd472",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-28T19:30:28Z"
+    },
+    {
       "name": "AnyPS5 — simnJS",
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "repository_url": "https://github.com/simnJS/AnyPS5",
@@ -8243,8 +8243,8 @@
       "discovered_at": "2026-11-28",
       "icon_key": "ce7eafcc5787c7c4ceefef69021e4acba767ade30adde353463f8ec0bad5ca02",
       "github_stars": 325,
-      "open_issues_count": 66,
-      "repository_updated_at": "2026-11-28T18:18:51Z"
+      "open_issues_count": 67,
+      "repository_updated_at": "2026-11-28T19:41:02Z"
     },
     {
       "name": "mis-payloads-ps5 — atanesmarc",
@@ -8375,6 +8375,32 @@
       "repository_updated_at": "2026-11-28T08:27:33Z"
     },
     {
+      "name": "PS5-GTAVI-Emulation",
+      "description": "An experimental PlayStation 5 emulation project focused on exploring the possibility of running Grand Theft Auto VI on Windows-based PCs.",
+      "repository_url": "https://github.com/galejaygranary/PS5-GTAVI-Emulation",
+      "category": "PS5 Auto-discovered",
+      "author": "galejaygranary",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-28",
+      "icon_key": "b157b2fd58cd039220e50f51978e9ba908905cbcea0820c093939753235b02c7",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-28T19:38:48Z"
+    },
+    {
+      "name": "PS5-60FPS-Patch-For-GTAVI",
+      "description": "A patch that unlocks a smooth 60FPS performance mode in GTA VI on PlayStation 5 consoles.",
+      "repository_url": "https://github.com/Loudibnadapter/PS5-60FPS-Patch-For-GTAVI",
+      "category": "PS5 Auto-discovered",
+      "author": "Loudibnadapter",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-28",
+      "icon_key": "227935514d42722df90edc1e40f485f2edc8b13cf4aab085aafe3aab2c0bfef4",
+      "github_stars": 1,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-28T19:30:01Z"
+    },
+    {
       "name": "AnyPS5 — boykopovar",
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "repository_url": "https://github.com/boykopovar/AnyPS5",
@@ -8383,8 +8409,8 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-28",
       "icon_key": "212af449392c2dee77170575aa3bedb6ada197bb94802024f7a933532bc32192",
-      "github_stars": 63078,
-      "open_issues_count": 2430,
+      "github_stars": 63083,
+      "open_issues_count": 2435,
       "repository_updated_at": "2026-11-28T18:40:46Z"
     },
     {
@@ -8401,32 +8427,6 @@
       "repository_updated_at": "2026-11-28T16:33:08Z"
     },
     {
-      "name": "ps5-payloads — xkzink",
-      "description": "Automatically discovered PS5-related GitHub repository.",
-      "repository_url": "https://github.com/xkzink/ps5-payloads",
-      "category": "PS5 Auto-discovered",
-      "author": "xkzink",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-28",
-      "icon_key": "31a4f6f69d0dc5cf0b29a42e2b9389cb89f305c0e088b2568eb6269eebe906e4",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-11-28T15:57:45Z"
-    },
-    {
-      "name": "PS5PRoAgent",
-      "description": "Android-App (Kivy/Python) zur Preis- und Verfügbarkeitsüberwachung der PlayStation 5 Pro 2 TB in 42 Shops – mit Radar-UI, Alarmen und Hintergrund-Scan.",
-      "repository_url": "https://github.com/xsensenmannx/PS5PRoAgent",
-      "category": "PS5 Auto-discovered",
-      "author": "xsensenmannx",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-28",
-      "icon_key": "575d727ae0416f0dc32ac4eab4be40392952843f6497470a7ca736786e5aa5a2",
-      "github_stars": 0,
-      "open_issues_count": 1,
-      "repository_updated_at": "2026-11-28T15:43:48Z"
-    },
-    {
       "name": "PrefBar",
       "description": "Standalone PS5 Performance Overlay",
       "repository_url": "https://github.com/X1NONs/PrefBar",
@@ -8441,7 +8441,7 @@
       "payload_filename": "Prefbar_V0.3.1.elf",
       "payload_url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
       "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-      "github_stars": 116,
+      "github_stars": 117,
       "open_issues_count": 3,
       "repository_updated_at": "2026-11-28T06:57:01Z",
       "last_update_days": 4,
@@ -9049,7 +9049,7 @@
       "discovered_at": "2026-11-28",
       "icon_key": "68c1c3880ac3361dae9d8f56b1021178fd8e75619e28ca5fe40dbb88187dd477",
       "github_stars": 12,
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "repository_updated_at": "2026-11-28T11:56:24Z"
     },
     {
@@ -9673,6 +9673,19 @@
       "repository_updated_at": "2026-11-03T01:32:53Z"
     },
     {
+      "name": "ps5-hwcon-plugin",
+      "description": "Decky Loader plugin for PS5 Linux hardware control.",
+      "repository_url": "https://github.com/NotHavocc/ps5-hwcon-plugin",
+      "category": "PS5 Auto-discovered",
+      "author": "NotHavocc",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-28",
+      "icon_key": "68c1c3880ac3361dae9d8f56b1021178fd8e75619e28ca5fe40dbb88187dd477",
+      "github_stars": 19,
+      "open_issues_count": 2,
+      "repository_updated_at": "2026-11-28T11:57:00Z"
+    },
+    {
       "name": "GTA6-Live-Mods",
       "description": "Live mods for GTA VI story mode on a jailbroken PS5, through ps5debug. Arabic / English Windows tool.",
       "repository_url": "https://github.com/0xOthmanGTA/GTA6-Live-Mods",
@@ -9681,7 +9694,7 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-28",
       "icon_key": "8742bbe4969af915ba24c4ec816c29f76ba9d4878b584886cf64260a10716ff3",
-      "github_stars": 21,
+      "github_stars": 22,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-28T01:05:57Z"
     },
