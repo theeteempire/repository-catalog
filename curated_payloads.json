@@ -636,6 +636,19 @@
       "category": "Utilities & Tools",
       "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
       "id": "pharaoh2k-ps5debug-ng-v1.3.2"
+    },
+    {
+      "name": "LeonidaLoader",
+      "filename": "LeonidaLoader.elf",
+      "url": "https://raw.githubusercontent.com/theeteempire/repository-catalog/main/payloads/LeonidaLoader.elf",
+      "source": "https://github.com/theeteempire/repository-catalog",
+      "source_direct": "https://raw.githubusercontent.com/theeteempire/repository-catalog/main/payloads/LeonidaLoader.elf",
+      "description": "Self-hosted ELF from Leonida v0.1 beta by AlexZero, a GTA VI story-mode mod loader for jailbroken PS5. Its embedded strings show it injecting custom in-game text such as update banners, objectives, ticker messages, toasts and timed help, and reporting 'Leonida v0.1 beta Loaded!' with an INPUT_SCRIPT_LS + INPUT_SCRIPT_RLEFT prompt. It requires ps5debug listening on TCP port 744 and stops with 'ps5debug not reachable on 744 - load ps5debug first' when that dependency is absent; it also checks that the game is running and writes /data/leonida_loader.log. No public repository, release page or source distribution was found, so the binary is hosted here with a SHA256 checksum for verification. Firmware support, game version and activation caveats are not documented upstream; no compatibility claim is made beyond the strings present in the ELF.",
+      "last_update": "2026-11-29",
+      "version": "v0.1 beta",
+      "category": "Game Tools & Mods",
+      "checksum": "fd4611a395696d652c38bed74918af3ba274d8e94cb2f831e49b287aad25754f",
+      "id": "leonidaloader-v0.1-beta-selfhosted"
     }
   ]
 }
