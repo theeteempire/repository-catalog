@@ -558,6 +558,71 @@
       "category": "System & Jailbreak",
       "checksum": "2acac07e93192856f15cf9dcac645c821ea20c9d2a75438ebcfd988f739828be",
       "id": "drakmor-kstuff-1.15-dr-test4"
+    },
+    {
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.5/vi-patch.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch/releases",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.5/vi-patch.elf",
+      "description": "Standalone PS5 payload from VI-Patch v1.5 for Grand Theft Auto VI, made only for PPSA38500 game version 01.002.001. Send with an ELF loader before launching the game; 60 FPS and Weather fix are on by default and the payload closes after applying, so resend it on every launch. Patch choices are set in /data/vi-patch/vipatch.txt (1 on, 0 off). 60 and 40 FPS need forced 120 Hz output via PS Patch System. Use this payload or the PPSA38500.xml, never both; the XML is not a direct ELF.",
+      "last_update": "2026-11-28",
+      "version": "v1.5",
+      "category": "Game Tools & Mods",
+      "checksum": "137b5a337ad99c631f842c3122b4545651ec1f221d2c049e114334015587c249",
+      "id": "zizc3-vi-patch-v1.5"
+    },
+    {
+      "name": "PS Patch System (PS5 loader)",
+      "filename": "patch-bundle-loader-prospero.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
+      "source": "https://github.com/illusionyy/ps-patch-system/releases",
+      "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
+      "description": "PS5 (Prospero) loader ELF for illusionyy's PS Patch System. Start elfldr on port 9021 and send this file to host the patch manager at http://127.0.0.1:23900 and apply user XML patches placed in /data/user/patches/xml_prospero to eboot.bin/(s)elf executables. If decompression fails, upstream suggests the uncompressed patch-bundle-prospero.elf. README confirms PS5 firmware 3.00-12.70; later release notes mention 13.20 offsets and 13.42/13.60 support.",
+      "last_update": "2026-10-11",
+      "version": "38108724867",
+      "category": "Utilities & Tools",
+      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
+      "id": "illusionyy-ps-patch-system-prospero-loader-38108724867"
+    },
+    {
+      "name": "PS Patch System (PS5 bundle)",
+      "filename": "patch-bundle-prospero.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-prospero.elf",
+      "source": "https://github.com/illusionyy/ps-patch-system/releases",
+      "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-prospero.elf",
+      "description": "Uncompressed PS5 (Prospero) patch bundle for illusionyy's PS Patch System, offered by upstream as the fallback when loader decompression fails. Still sent through elfldr on port 9021; XML patches belong in /data/user/patches/xml_prospero. It is an alternative to patch-bundle-loader-prospero.elf, not an additional step.",
+      "last_update": "2026-10-11",
+      "version": "38108724867",
+      "category": "Utilities & Tools",
+      "checksum": "46037f9c6fe63001f8a7ff90faffe90edac6f36220c8ab32310f3b88eb5074cf",
+      "id": "illusionyy-ps-patch-system-prospero-bundle-38108724867"
+    },
+    {
+      "name": "PS Patch System (PS4 loader)",
+      "filename": "patch-bundle-loader-orbis.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-orbis.elf",
+      "source": "https://github.com/illusionyy/ps-patch-system/releases",
+      "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-orbis.elf",
+      "description": "PS4 (Orbis) loader ELF for illusionyy's PS Patch System. Start elfldr on port 9021 and send this file to host the patch manager on port 23900 and apply user XML patches from /data/user/patches/xml_orbis. This is the PS4 variant; PS5 uses patch-bundle-loader-prospero.elf. README lists PS4 firmware 9.00-12.52 as confirmed.",
+      "last_update": "2026-10-11",
+      "version": "38108724867",
+      "category": "Utilities & Tools",
+      "checksum": "2467743d9cbda07a09647324201c530c6bffaa3b3a456dee0990821aa2eb82ad",
+      "id": "illusionyy-ps-patch-system-orbis-loader-38108724867"
+    },
+    {
+      "name": "PS Patch System (PS4 bundle)",
+      "filename": "patch-bundle-orbis.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-orbis.elf",
+      "source": "https://github.com/illusionyy/ps-patch-system/releases",
+      "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-orbis.elf",
+      "description": "Uncompressed PS4 (Orbis) patch bundle fallback for illusionyy's PS Patch System when loader decompression fails. Sent through elfldr on port 9021; XML patches belong in /data/user/patches/xml_orbis. Alternative to patch-bundle-loader-orbis.elf, not an additional step.",
+      "last_update": "2026-10-11",
+      "version": "38108724867",
+      "category": "Utilities & Tools",
+      "checksum": "de316e305dc64d658817718912d3b9e35d922f2922a8ae1e10379711acbdea6a",
+      "id": "illusionyy-ps-patch-system-orbis-bundle-38108724867"
     }
   ]
 }

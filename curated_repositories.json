@@ -1024,6 +1024,32 @@
       "payload_filename": "GTAVI.UnlockFPS_v1.15.elf",
       "payload_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.15/GTAVI.UnlockFPS_v1.15.elf",
       "checksum": "09258095452838e6e38e2e5301dc534eb215f48e1288e1a980b555d1e82eb48b"
+    },
+    {
+      "name": "VI-Patch",
+      "description": "Patch set for Grand Theft Auto VI on PS5, made for PPSA38500 game version 01.002.001 only. Provides 60 FPS and 40 FPS modes (both need forced 120 Hz output in PS Patch System), 1080p rendering, weather fix, close-game fix, first-person mode and several visual toggles. Stable v1.5 ships both a PS Patch System XML and a standalone vi-patch.elf; use only one of the two, and resend the payload before each game launch because it closes after applying patches. Patch choices are read from /data/vi-patch/vipatch.txt. The XML is not a direct ELF and is not catalogued as a payload.",
+      "repository_url": "https://github.com/ZiZc3/VI-Patch",
+      "category": "Game Tools & Mods",
+      "author": "ZiZc3",
+      "payload_available": true,
+      "version": "v1.5",
+      "last_update": "2026-11-28",
+      "payload_filename": "vi-patch.elf",
+      "payload_url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.5/vi-patch.elf",
+      "checksum": "137b5a337ad99c631f842c3122b4545651ec1f221d2c049e114334015587c249"
+    },
+    {
+      "name": "PS Patch System",
+      "description": "App patching system for PS4 and PS5 by illusionyy. Hosts a local web UI on port 23900 for user XML patches applied to eboot.bin and (s)elf executables (no dynamic (s)prx support yet). Requires elfldr on port 9021 and the matching platform loader ELF: orbis for PS4, prospero for PS5; XML goes to /data/user/patches/xml_orbis or xml_prospero. README lists confirmed firmware PS4 9.00-12.52 and PS5 3.00-12.70; later release notes mention 13.20 offsets and 13.42/13.60 support. Stable release 38108724867 also patches shellcore pre-launch update checks. The separate df-demo-550 branch is PS5 5.50 retail only.",
+      "repository_url": "https://github.com/illusionyy/ps-patch-system",
+      "category": "Utilities & Tools",
+      "author": "illusionyy",
+      "payload_available": true,
+      "version": "38108724867",
+      "last_update": "2026-10-11",
+      "payload_filename": "patch-bundle-loader-prospero.elf",
+      "payload_url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
+      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589"
     }
   ]
 }
