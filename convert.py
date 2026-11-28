@@ -34,6 +34,15 @@ MIRROR_ICONS_URL = (
     "https://raw.githubusercontent.com/itsPLK/ps5-payloads-mirror/"
     "main/icons.json"
 )
+# Permanent exclusion: the itsPLK mirror is a redistribution endpoint, not a
+# project. Its repository entry and every payload hosted on it are dropped at
+# every ingestion point; other itsPLK projects remain unaffected.
+EXCLUDED_REPOSITORY_KEYS = frozenset({"itsplk/ps5-payloads-mirror"})
+# Known repository renames: keep one canonical URL per project.
+REPOSITORY_REDIRECTS = {
+    "opensourcerer-dev/ps5debug-ng": "Pharaoh2k/ps5debug-NG",
+}
+CATALOG_FEED_URL = "https://theeteempire.github.io/repository-catalog/payloads_v2.json"
 # Additional independent payload catalogs. Each one is optional: a missing,
 # rate-limited, or schema-changed feed is skipped without failing the build.
 EXTRA_PAYLOAD_FEEDS = (
@@ -146,6 +155,9 @@ def repository_record(obj: dict[str, Any]) -> dict[str, Any] | None:
 
     if not url:
         return None
+    url = redirect_repository_url(url)
+    if is_excluded_repository(url):
+        return None
 
     name = get_first(obj, NAME_KEYS)
     if not name:
@@ -203,6 +215,42 @@ def canonical_repo(value: Any) -> str | None:
     # Keep non-GitHub identities host-qualified so GitHub API calls are never
     # aimed at a same-named repository on the wrong forge.
     return f"{host}/{owner}/{repo}" if host == FORGEJO_HOST else f"{owner}/{repo}"
+
+
+def canonicalize_repo_id(value: Any) -> str | None:
+    """Resolve a repository URL/identity to its canonical owner/repo identity."""
+    key = canonical_repo(value)
+    if key:
+        return REPOSITORY_REDIRECTS.get(key.casefold(), key)
+    if isinstance(value, str):
+        identity = value.strip().strip("/")
+        if identity:
+            return REPOSITORY_REDIRECTS.get(identity.casefold(), identity)
+    return None
+
+
+def is_excluded_repo_key(key: Any) -> bool:
+    return bool(key) and str(key).casefold() in EXCLUDED_REPOSITORY_KEYS
+
+
+def is_excluded_repository(value: Any) -> bool:
+    return is_excluded_repo_key(canonicalize_repo_id(value))
+
+
+def is_excluded_payload(item: dict[str, Any]) -> bool:
+    """True when a payload URL or its upstream source resolves to the excluded mirror."""
+    return any(is_excluded_repository(item.get(field)) for field in ("url", "source", "source_direct"))
+
+
+def redirect_repository_url(url: Any) -> Any:
+    """Replace a known stale repository URL with its canonical upstream URL."""
+    if not isinstance(url, str):
+        return url
+    identity = canonical_repo(url)
+    if not identity:
+        return url
+    target = REPOSITORY_REDIRECTS.get(identity.casefold())
+    return f"https://github.com/{target}" if target else url
 
 
 def is_github_repo_id(full_name: str | None) -> bool:
@@ -653,6 +701,8 @@ def load_extra_payload_feeds(
         for item in items:
             if not isinstance(item, dict) or not is_direct_asset_url(item.get("url")):
                 continue
+            if is_excluded_payload(item):
+                continue
             if not all(isinstance(item.get(key), str) and item[key].strip()
                        for key in ("name", "filename", "url")):
                 continue
@@ -862,12 +912,16 @@ def main() -> int:
     known_urls = {str(record.get("repository_url") or "").lower().rstrip("/") for record in repositories}
     auto_discovered = discover_github_repositories(known_urls)
     for record in auto_discovered:
+        if is_excluded_repository(record.get("repository_url")):
+            continue
         url_key = str(record.get("repository_url") or "").lower().rstrip("/")
         if url_key and url_key not in known_urls:
             repositories.append(record)
             known_urls.add(url_key)
     social_discovered = discover_from_bluesky(known_urls)
     for record in social_discovered:
+        if is_excluded_repository(record.get("repository_url")):
+            continue
         url_key = str(record.get("repository_url") or "").lower().rstrip("/")
         if url_key and url_key not in known_urls:
             repositories.append(record)
@@ -906,12 +960,17 @@ def main() -> int:
     if not isinstance(mirror_payloads, list):
         print("ERROR: itsPLK mirror schema changed; expected payloads array.", file=sys.stderr)
         return 3
+    excluded_mirror_count = sum(1 for item in mirror_payloads if is_excluded_payload(item))
+    if excluded_mirror_count:
+        print(f"Excluded {excluded_mirror_count} payloads hosted on the permanently excluded itsPLK mirror feed.")
 
     payloads: list[dict[str, Any]] = []
     payload_by_repo: dict[str, dict[str, Any]] = {}
     seen_payload_urls: set[str] = set()
     for item in mirror_payloads:
         if not isinstance(item, dict) or not is_direct_asset_url(item.get("url")):
+            continue
+        if is_excluded_payload(item):
             continue
         if not all(isinstance(item.get(k), str) and item[k].strip()
                    for k in ("name", "filename", "url")):
@@ -937,6 +996,8 @@ def main() -> int:
         curated_payload_records = []
     for item in curated_payload_records:
         if not isinstance(item, dict) or not is_direct_asset_url(item.get("url")):
+            continue
+        if is_excluded_payload(item):
             continue
         if not all(isinstance(item.get(k), str) and item[k].strip() for k in ("name", "filename", "url")):
             continue
@@ -990,6 +1051,8 @@ def main() -> int:
     for record in repositories:
         full_name = canonical_repo(record["repository_url"])
         if not full_name:
+            continue
+        if is_excluded_repo_key(full_name):
             continue
         repo_key = full_name.lower()
         match = payload_by_repo.get(repo_key)
@@ -1362,7 +1425,7 @@ def main() -> int:
         "name": "Payload Catalog",
         "schema_version": 2,
         "generated_at": generated_at,
-        "source": MIRROR_URL,
+        "source": CATALOG_FEED_URL,
         "icons_url": "https://theeteempire.github.io/repository-catalog/icons.json",
         "payloads": payloads,
     }
