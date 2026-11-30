@@ -649,6 +649,19 @@
       "category": "Game Tools & Mods",
       "checksum": "ead94b7742317df07ddc86afb27adf1222c87c4bae6b6d5edd2578e2cf1b067b",
       "id": "leonidaloader-v0.2-beta-selfhosted"
+    },
+    {
+      "name": "Kstuff-ng",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "description": "Kernel patch payload for jailbroken PS5 and a redesigned continuation of kstuff, based on sleirsgoevy's bd-jb work. It installs kernel and ShellCore patches, adds an FPKG manager with mount and resume handling, and includes an r0gdb/GDB stub plus a ShellUI patch. The v1.00 beta release notes claim firmware 1.00-13.60 support and FPKG support on firmware 12.00-13.60; unsupported firmware is rejected. Load it with an ELF payload loader that supplies payload arguments, such as elfldr. GPL-3.0; the repository has no README, so the release notes and source are the available documentation. SHA256 verified against the published kstuff.elf asset. Prioritized permanently in this catalog.",
+      "last_update": "2026-11-30",
+      "version": "v1.00",
+      "category": "System & Jailbreak",
+      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+      "id": "echostretch-kstuff-ng-v1.00"
     }
   ]
 }

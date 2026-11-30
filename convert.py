@@ -42,6 +42,10 @@ EXCLUDED_REPOSITORY_KEYS = frozenset({"itsplk/ps5-payloads-mirror"})
 REPOSITORY_REDIRECTS = {
     "opensourcerer-dev/ps5debug-ng": "Pharaoh2k/ps5debug-NG",
 }
+# Permanent priority list: these projects stay at the top of both published
+# feeds and are always rechecked for newer releases, even when the mirror
+# already carries a payload for them.
+PRIORITY_REPOSITORY_KEYS = frozenset({"echostretch/kstuff-ng"})
 CATALOG_FEED_URL = "https://theeteempire.github.io/repository-catalog/payloads_v2.json"
 # Additional independent payload catalogs. Each one is optional: a missing,
 # rate-limited, or schema-changed feed is skipped without failing the build.
@@ -240,6 +244,15 @@ def is_excluded_repository(value: Any) -> bool:
 def is_excluded_payload(item: dict[str, Any]) -> bool:
     """True when a payload URL or its upstream source resolves to the excluded mirror."""
     return any(is_excluded_repository(item.get(field)) for field in ("url", "source", "source_direct"))
+
+
+def is_priority_repository(value: Any) -> bool:
+    key = canonicalize_repo_id(value)
+    return bool(key) and key.casefold() in PRIORITY_REPOSITORY_KEYS
+
+
+def is_priority_payload(item: dict[str, Any]) -> bool:
+    return any(is_priority_repository(item.get(field)) for field in ("url", "source", "source_direct"))
 
 
 def redirect_repository_url(url: Any) -> Any:
@@ -1409,6 +1422,11 @@ def main() -> int:
             payload["download_count"] = count
             payload["download_count_source"] = "github_release_asset"
         add_freshness_fields(payload)
+
+    # Keep permanently prioritized projects first in both published feeds.
+    # Python's stable sort preserves the existing order for every other record.
+    repositories.sort(key=lambda record: 0 if is_priority_repository(record.get("repository_url")) else 1)
+    payloads.sort(key=lambda payload: 0 if is_priority_payload(payload) else 1)
 
     generated_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     index_doc = {

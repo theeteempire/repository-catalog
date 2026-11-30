@@ -114,6 +114,8 @@ The catalog combines several kinds of upstream data:
 
 The exact collection scope depends on the source lists and search terms configured in the project. Search results may vary with repository names, descriptions, README content, topics, indexing, and API limits. Social posts are treated as pointers only; they are never used as evidence for stars, downloads, versions, or compatibility.
 
+A small permanent priority list in `convert.py` keeps designated high-importance projects (currently `EchoStretch/kstuff-ng`) first in both published feeds and always rechecks their releases, even when the mirror already carries a payload. Prioritization changes ordering only; normal verification and validation rules still apply.
+
 Finding a repository does not automatically mean that it has a valid downloadable asset to publish. Private repositories are not included in public discovery.
 
 ## Automatic updates
