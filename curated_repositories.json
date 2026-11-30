@@ -938,6 +938,32 @@
       "checksum": "7f20c9753b75832042435b86b25039ddf82f49b8edea7a49cf94c5707f0fc30e"
     },
     {
+      "name": "IZ2S",
+      "description": "PC setup panel and on-console application launcher for Nintendo Switch 2 that uses the Switch 1 cartridge of Civilization VII as its entry point, with LayeredFS game mods based on kaiHEN 20261128.1 and the bundled NX2 BreRun 0.8.14. Requires Switch 2 firmware 23.0.1 and the Civilization VII cartridge at version 1.0.0; the first wireless-lobby installation needs native Linux x64/ARM64 with a compatible Wi-Fi radio and your own Switch 1 prod.keys, and Windows, WSL and macOS are not supported installation targets. Distributed as IZ2S-0.4.0-linux.zip, which contains the matching SD archive, not as a direct NRO; the SmileBASIC 4 edition is maintained in the separate IZ2S-SB4 repository, and no keys, BIOS, games, saves or console-specific graphics cache are included.",
+      "repository_url": "https://github.com/byizmysh/IZ2S-Platform",
+      "category": "Homebrew & UI",
+      "author": "byizmysh",
+      "payload_available": false,
+      "version": "v0.4.0",
+      "last_update": "2026-11-30",
+      "package_filename": "IZ2S-0.4.0-linux.zip",
+      "package_url": "https://github.com/byizmysh/IZ2S-Platform/releases/download/v0.4.0/IZ2S-0.4.0-linux.zip",
+      "package_checksum": "11793c8840ecafc14573e6764a7c2308f7c398c17d413337f026b2ec52fe094c"
+    },
+    {
+      "name": "kaiHEN",
+      "description": "Homebrew environment and minimal custom firmware for Nintendo Switch 2 that starts HEN and its plugins, maps NROs into client processes with JIT support, opens the homebrew loader when a native game is started with R held, and provides LayeredFS game mods for Switch 2 and Switch 1 titles. The release warns that it is still a work in progress, grants full system access including the system NAND, and that malicious homebrew could brick the console permanently; a known issue hides file names with non-ASCII characters in folder listings, OunceShell and FTP. Distributed as kaiHEN-20261128.1.zip for the SD card root plus a devkitPro libkaihen package, not as a direct NRO or ELF payload.",
+      "repository_url": "https://github.com/ouncebrew/kaihen",
+      "category": "System & Jailbreak",
+      "author": "ouncebrew",
+      "payload_available": false,
+      "version": "20261128.1",
+      "last_update": "2026-11-28",
+      "package_filename": "kaiHEN-20261128.1.zip",
+      "package_url": "https://github.com/ouncebrew/kaihen/releases/download/20261128.1/kaiHEN-20261128.1.zip",
+      "package_checksum": "d053160eb39c56935cb1825719cc7e1d567a0d067a7a87a7e7419c4f132ed219"
+    },
+    {
       "name": "IZtwiNS2",
       "description": "Twitch client for Nintendo Switch 2, distributed as a native IZ2S IZA and as a KaiHEN NRO build. The NRO is directly launchable under kaiHEN; the IZA build requires an IZ2S-compatible launcher.",
       "repository_url": "https://github.com/byizmysh/IZtwiNS2",
