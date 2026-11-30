@@ -1,7 +1,7 @@
 {
   "name": "Repository Catalog",
   "schema_version": 2,
-  "generated_at": "2026-11-30T18:35:06+00:00",
+  "generated_at": "2026-11-30T18:46:50+00:00",
   "source": "https://raw.githubusercontent.com/nexgen999/PS5-Repository-List/main/json/repos-database.json",
   "count": 685,
   "payload_count": 704,
@@ -293,7 +293,7 @@
       "payload_filename": "OnionHEN.elf",
       "payload_url": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf",
       "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
-      "github_stars": 622,
+      "github_stars": 623,
       "open_issues_count": 14,
       "repository_updated_at": "2026-11-30T15:01:50Z",
       "last_update_days": 46,
@@ -984,7 +984,7 @@
       "payload_filename": "nanodns.elf",
       "payload_url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
-      "github_stars": 630,
+      "github_stars": 631,
       "open_issues_count": 14,
       "repository_updated_at": "2026-10-12T14:55:40Z",
       "last_update_days": 118,
@@ -1567,8 +1567,8 @@
       "last_update": "2026-11-13",
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "github_stars": 241,
-      "open_issues_count": 15,
-      "repository_updated_at": "2026-11-13T21:29:21Z",
+      "open_issues_count": 13,
+      "repository_updated_at": "2026-11-30T18:36:16Z",
       "last_update_days": 17,
       "last_update_months": 0.6
     },
@@ -2738,9 +2738,9 @@
       "category": "Repositories",
       "author": "meta",
       "icon_key": "739403e3e9c4863d91065b08e17bd05d5feba828b41d354944997adf1db8d34e",
-      "github_stars": 28396,
+      "github_stars": 28397,
       "open_issues_count": 402,
-      "repository_updated_at": "2026-11-30T18:26:46Z"
+      "repository_updated_at": "2026-11-30T18:42:34Z"
     },
     {
       "name": "HYPERHEN",
@@ -3453,7 +3453,7 @@
       "payload_filename": "ps5upload-13.0.13.elf",
       "payload_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.13/ps5upload-13.0.13.elf",
       "checksum": "b0438415120b1678611401233ff822b180f77303bef80174eddbfafe59e8ff85",
-      "github_stars": 1544,
+      "github_stars": 1545,
       "open_issues_count": 9,
       "repository_updated_at": "2026-11-30T17:57:11Z",
       "last_update_days": 0,
@@ -3700,7 +3700,7 @@
       "payload_filename": "elfldr-ps5.elf",
       "payload_url": "https://github.com/ps5-payload-dev/elfldr/releases/download/v0.28/elfldr-ps5.elf",
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
-      "github_stars": 198,
+      "github_stars": 199,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-19T22:33:40Z",
       "last_update_days": 11,
@@ -4068,7 +4068,7 @@
       "package_checksum": "71424fb71b112912292aad7b5d230d9197258e421fa1bb2aa17b1051a020b4c1",
       "icon_key": "44d63d7af0c21e5f503cf7e151276d785f3a2ffb64ecf8a0f66a1b884438c2f7",
       "github_stars": 1506,
-      "open_issues_count": 54,
+      "open_issues_count": 55,
       "repository_updated_at": "2026-11-23T13:02:35Z",
       "last_update_days": 7,
       "last_update_months": 0.2
@@ -4443,14 +4443,14 @@
       "author": "strongt1me",
       "icon_key": "3b815985bf2a65b51ae5b608179a3dc777b84bdf9470f4ca1abe1a47901a939b",
       "payload_available": true,
-      "payload_filename": "PS5_Cooling_System_Center_v2.2.0.elf",
-      "payload_url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.2.0/PS5_Cooling_System_Center_v2.2.0.elf",
-      "version": "v2.2.0",
+      "payload_filename": "PS5_Cooling_System_Center_v2.3.0.elf",
+      "payload_url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.0/PS5_Cooling_System_Center_v2.3.0.elf",
+      "version": "v2.3.0",
       "last_update": "2026-11-30",
-      "checksum": "94e06cbb8917b70e141b02caf8310e6d0f1b6d147360b1575d490cf44536dba7",
+      "checksum": "ab2d2c8532fce7093bf161c46a432e72ef85c0fe2fe956621b40dd2ba7e5ac07",
       "github_stars": 13,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-11-30T18:21:12Z",
+      "repository_updated_at": "2026-11-30T18:38:38Z",
       "last_update_days": 0,
       "last_update_months": 0.0
     },
@@ -7163,8 +7163,8 @@
       "checksum": "36cd0ce5c1e1be00ffaa78593dd3d073d86fa1ccbddc713ed95c36dd9587339a",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
       "github_stars": 675,
-      "open_issues_count": 6,
-      "repository_updated_at": "2026-11-30T14:12:58Z",
+      "open_issues_count": 5,
+      "repository_updated_at": "2026-11-30T18:39:26Z",
       "last_update_days": 1,
       "last_update_months": 0.0
     },
@@ -7641,7 +7641,7 @@
       "payload_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf",
       "checksum": "62458e07ec2dc84de3fd5aaa96cfa749a0d281f5bdcc1fd60e492db8cbfe88b6",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 601,
+      "github_stars": 602,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-30T09:50:50Z",
       "last_update_days": 0,
@@ -7660,7 +7660,7 @@
       "payload_url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7.5/vi-patch.elf",
       "checksum": "5482c22754c93d501d875e4a4f6608dd1659ec22399960d904dcd2ffa62afe1c",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 960,
+      "github_stars": 961,
       "open_issues_count": 68,
       "repository_updated_at": "2026-11-30T07:25:42Z",
       "last_update_days": 0,
@@ -7684,6 +7684,19 @@
       "repository_updated_at": "2026-10-11T03:33:58Z",
       "last_update_days": 50,
       "last_update_months": 1.6
+    },
+    {
+      "name": "ps5-bootc",
+      "description": "bootc images (Bazzite, Aurora, Bluefin, ...) for the PlayStation 5",
+      "repository_url": "https://github.com/eseiker/ps5-bootc",
+      "category": "PS5 Auto-discovered",
+      "author": "eseiker",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-30",
+      "icon_key": "9ca6b69abe1d9d3ba356f2d7c16dc0eaafe69406df5b0fc7a7c9fd2ce28bcb87",
+      "github_stars": 1,
+      "open_issues_count": 1,
+      "repository_updated_at": "2026-11-30T18:36:55Z"
     },
     {
       "name": "vice-suite",
@@ -8072,6 +8085,19 @@
       "last_update_months": 1.4
     },
     {
+      "name": "zstd-catalog",
+      "description": "Catalogo comunitario del grupo \"PS5 jailbreak 1.xx 14.10 en español\"",
+      "repository_url": "https://github.com/FrancoVoid9/zstd-catalog",
+      "category": "PS5 Auto-discovered",
+      "author": "FrancoVoid9",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-30",
+      "icon_key": "97abf27bd0ce605d2af3595c84ec26acf3c8a8b300b787a6d97ab396790f33f4",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-30T18:39:01Z"
+    },
+    {
       "name": "save-garage — NotHGM",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
       "repository_url": "https://github.com/NotHGM/save-garage",
@@ -8096,19 +8122,6 @@
       "github_stars": 21,
       "open_issues_count": 2,
       "repository_updated_at": "2026-11-30T17:36:41Z"
-    },
-    {
-      "name": "zstd-catalog",
-      "description": "Catalogo comunitario del grupo \"PS5 jailbreak 1.xx 14.10 en español\"",
-      "repository_url": "https://github.com/FrancoVoid9/zstd-catalog",
-      "category": "PS5 Auto-discovered",
-      "author": "FrancoVoid9",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-30",
-      "icon_key": "97abf27bd0ce605d2af3595c84ec26acf3c8a8b300b787a6d97ab396790f33f4",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-11-30T18:32:34Z"
     },
     {
       "name": "GreenHatBoy",
@@ -8226,19 +8239,6 @@
       "repository_updated_at": "2026-11-30T06:30:54Z"
     },
     {
-      "name": "ps5-bootc",
-      "description": "bootc images (Bazzite, Aurora, Bluefin, ...) for the PlayStation 5",
-      "repository_url": "https://github.com/eseiker/ps5-bootc",
-      "category": "PS5 Auto-discovered",
-      "author": "eseiker",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-30",
-      "icon_key": "9ca6b69abe1d9d3ba356f2d7c16dc0eaafe69406df5b0fc7a7c9fd2ce28bcb87",
-      "github_stars": 1,
-      "open_issues_count": 2,
-      "repository_updated_at": "2026-11-30T18:30:34Z"
-    },
-    {
       "name": "k-inj",
       "description": "PS5 payload that mounts per-game fakelib kits at launch, with a web page to build, test and measure them",
       "repository_url": "https://github.com/mcboing/k-inj",
@@ -8308,8 +8308,8 @@
       "discovered_at": "2026-11-30",
       "icon_key": "ce7eafcc5787c7c4ceefef69021e4acba767ade30adde353463f8ec0bad5ca02",
       "github_stars": 333,
-      "open_issues_count": 87,
-      "repository_updated_at": "2026-11-30T18:25:29Z"
+      "open_issues_count": 89,
+      "repository_updated_at": "2026-11-30T18:42:16Z"
     },
     {
       "name": "ps5-payloads-mirror — farquer",
@@ -8381,7 +8381,7 @@
       "discovered_at": "2026-11-30",
       "icon_key": "212af449392c2dee77170575aa3bedb6ada197bb94802024f7a933532bc32192",
       "github_stars": 63389,
-      "open_issues_count": 2503,
+      "open_issues_count": 2505,
       "repository_updated_at": "2026-11-30T17:46:44Z"
     },
     {
@@ -9710,7 +9710,7 @@
       "version": "v1.1.1",
       "last_update": "2026-11-30",
       "checksum": "8990eeb7b90c5d740bed949bc4578288db2bda99c7eba328ce0afd463feccbd0",
-      "github_stars": 244,
+      "github_stars": 246,
       "open_issues_count": 18,
       "repository_updated_at": "2026-11-30T03:09:20Z",
       "last_update_days": 0,
