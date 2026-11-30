@@ -662,6 +662,19 @@
       "category": "System & Jailbreak",
       "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
       "id": "echostretch-kstuff-ng-v1.00"
+    },
+    {
+      "name": "GTA VI Arabic Patch",
+      "filename": "GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
+      "url": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch/releases/download/v1.00/GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
+      "source": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch/releases",
+      "source_direct": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch/releases/download/v1.00/GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
+      "description": "Runtime Arabic localization patch for GTA VI on jailbroken PS5, by 402 (0x-402) and h5d7r. It redirects the game's text-entry lookup, file opens and font loading to an embedded Arabic dictionary and font set in memory, without reinstalling or modifying the game package. Load it before starting GTA VI: if the game is opened first, Arabic text shows as boxes or disappears, and the payload must be resent after every PS5 reboot. Delivery options documented upstream are Hermes Link, PS5 Payload Manager (data/pldmgr/payloads) and the etaHEN ToolBox payload list (data/etaHEN/payloads). The ~197 MiB v1.00 build rejects a mismatched game build via the eboot signature. No firmware range or specific game build list is published; use the release matching your game version. GPL-3.0; independent and not affiliated with Rockstar Games or Take-Two.",
+      "last_update": "2026-11-30",
+      "version": "v1.00",
+      "category": "Game Tools & Mods",
+      "checksum": "50df3daebedb8455d03f5e00b344e9c3c3563c361d8314a550af7e1e2b091cf4",
+      "id": "0x402-gta-vi-arabic-patch-v1.00"
     }
   ]
 }
