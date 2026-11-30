@@ -1128,6 +1128,19 @@
       "payload_filename": "GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
       "payload_url": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch/releases/download/v1.00/GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
       "checksum": "50df3daebedb8455d03f5e00b344e9c3c3563c361d8314a550af7e1e2b091cf4"
+    },
+    {
+      "name": "LPZ Framegen",
+      "description": "Frame-generation payload for GTA VI on a jailbroken base PS5 (Fat or Slim; PS5 Pro is not supported). It keeps the game's locked 30 FPS rendering and inserts a MihawkGen-generated frame between real frames so the display receives 60 FPS, with a Guard pass that checks generated pixels against the game's own motion vectors and depth, replacing wrong pixels and keeping the HUD, minimap and subtitles sharp. Tested on firmware 13.60 with GTA VI PPSA38500 v01.002.001; other regions and game versions are untested and will most likely not work. Requires kstuff, elfldr on port 9021 and PS5 Payload Manager autoload, loaded after kstuff and elfldr, with the console restarted and the game started only after the payload; a 60 Hz display with HDR off is required, and another FPS unlocker must not run at the same time. At launch it sets internal resolution to 60% (adjustable 50-67%), disables motion blur, defaults to Performance shadows and volumetrics and applies close-crash CE-108255-1 and weather fixes only when the game bytes match. Menu is L1+R1+Right, toggle L1+R1+Left; settings and logs live under /data/lpz/. v1.1.1 switches back to the Balanced preset with a notification after a mode crash. GPL-3.0-or-later; MihawkGen is by Mihawk.",
+      "repository_url": "https://github.com/Lilpez/LPZ-Framegen",
+      "category": "Game Tools & Mods",
+      "author": "Lilpez",
+      "payload_available": true,
+      "version": "v1.1.1",
+      "last_update": "2026-11-30",
+      "payload_filename": "lpz_framegen.elf",
+      "payload_url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf",
+      "checksum": "8990eeb7b90c5d740bed949bc4578288db2bda99c7eba328ce0afd463feccbd0"
     }
   ]
 }

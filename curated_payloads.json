@@ -675,6 +675,19 @@
       "category": "Game Tools & Mods",
       "checksum": "50df3daebedb8455d03f5e00b344e9c3c3563c361d8314a550af7e1e2b091cf4",
       "id": "0x402-gta-vi-arabic-patch-v1.00"
+    },
+    {
+      "name": "LPZ Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf",
+      "description": "Single-file frame-generation payload for GTA VI on a jailbroken base PS5 (not PS5 Pro). It leaves the game at its locked 30 FPS and inserts a MihawkGen-generated frame between real frames for 60 FPS output; a Guard pass uses the game's motion vectors and depth to replace wrong generated pixels and keeps the HUD, minimap and subtitles sharp. Requires kstuff, elfldr on port 9021 and PS5 Payload Manager autoload, loaded after kstuff and elfldr, with a reboot and the game started only after the payload. Tested only on firmware 13.60 with GTA VI PPSA38500 v01.002.001; other regions and versions are untested and likely fail, and HDR must be off on a 60 Hz display. It sets internal resolution to 60% (50-67% adjustable), disables motion blur, defaults to Performance shadows and volumetrics and applies close-crash CE-108255-1 and weather fixes only when game bytes match. Do not run another FPS unlocker with it. Menu L1+R1+Right, toggle L1+R1+Left; config and logs under /data/lpz/. v1.1.1 falls back to Balanced with a notification after a mode crash. GPL-3.0-or-later.",
+      "last_update": "2026-11-30",
+      "version": "v1.1.1",
+      "category": "Game Tools & Mods",
+      "checksum": "8990eeb7b90c5d740bed949bc4578288db2bda99c7eba328ce0afd463feccbd0",
+      "id": "lilpez-lpz-framegen-v1.1.1"
     }
   ]
 }
