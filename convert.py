@@ -1046,9 +1046,10 @@ def main() -> int:
     # newly published projects and can refresh an entry when they are strictly newer.
     load_extra_payload_feeds(EXTRA_PAYLOAD_FEEDS, payloads, seen_payload_urls, payload_by_repo)
 
-    # Only poll GitHub Releases for curated projects and repositories that do not
-    # already have a direct ELF in the upstream mirror. The mirror refreshes every
-    # six hours, so rechecking every already-covered repository wastes API calls.
+    # Only poll GitHub Releases for curated projects, permanently prioritized
+    # projects, and repositories that do not already have a direct ELF in the
+    # upstream mirror. The mirror refreshes every six hours, so rechecking every
+    # other already-covered repository wastes API calls.
     curated_repo_keys = {
         key
         for obj in curated_records
@@ -1102,9 +1103,10 @@ def main() -> int:
                 record["icon_key"] = add_avatar_icon(f"https://github.com/{full_name.split('/')[0]}.png?size=128", icons)
 
         # Existing mirror payloads are already refreshed from the mirror every six
-        # hours. Poll Releases only for curated records (to refresh pinned assets)
-        # or repositories without a mirror payload (to discover new direct ELF assets).
-        if match and repo_key not in curated_repo_keys:
+        # hours. Poll Releases for curated records (to refresh pinned assets),
+        # permanently prioritized projects (to catch new releases promptly), or
+        # repositories without a mirror payload (to discover new direct ELF assets).
+        if match and repo_key not in curated_repo_keys and not is_priority_repository(full_name):
             continue
 
         if not is_github_repo_id(full_name):
