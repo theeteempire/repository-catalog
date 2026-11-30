@@ -1,9 +1,9 @@
 {
   "name": "Repository Catalog",
   "schema_version": 2,
-  "generated_at": "2026-11-30T19:57:32+00:00",
+  "generated_at": "2026-11-30T20:08:05+00:00",
   "source": "https://raw.githubusercontent.com/nexgen999/PS5-Repository-List/main/json/repos-database.json",
-  "count": 690,
+  "count": 694,
   "payload_count": 705,
   "icons_url": "https://theeteempire.github.io/repository-catalog/icons.json",
   "repositories": [
@@ -20,9 +20,9 @@
       "payload_url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
       "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 596,
-      "open_issues_count": 6,
-      "repository_updated_at": "2026-11-30T19:54:45Z",
+      "github_stars": 600,
+      "open_issues_count": 4,
+      "repository_updated_at": "2026-11-30T20:01:30Z",
       "last_update_days": 0,
       "last_update_months": 0.0
     },
@@ -1210,7 +1210,7 @@
       "payload_filename": "kstuff.elf",
       "payload_url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
-      "github_stars": 1064,
+      "github_stars": 1065,
       "open_issues_count": 29,
       "repository_updated_at": "2026-10-20T03:10:21Z",
       "last_update_days": 71,
@@ -1997,7 +1997,7 @@
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
       "icon_key": "e802430190357ad25547fb2f90eca0c23b93f59e4be689c6982778714c1ac23e",
       "github_stars": 893,
-      "open_issues_count": 21,
+      "open_issues_count": 22,
       "repository_updated_at": "2026-11-30T14:54:32Z",
       "last_update_days": 0,
       "last_update_months": 0.0
@@ -4448,7 +4448,7 @@
       "version": "v2.3.0",
       "last_update": "2026-11-30",
       "checksum": "ab2d2c8532fce7093bf161c46a432e72ef85c0fe2fe956621b40dd2ba7e5ac07",
-      "github_stars": 14,
+      "github_stars": 15,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-30T19:15:25Z",
       "last_update_days": 0,
@@ -4480,7 +4480,7 @@
       "checksum": "34c8d855230492054fca75875c790ca395bfcd85fbd172e3827335448d22d16e",
       "github_stars": 14,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-11-21T15:37:24Z",
+      "repository_updated_at": "2026-11-30T20:02:25Z",
       "last_update_days": 10,
       "last_update_months": 0.3
     },
@@ -7476,7 +7476,7 @@
       "payload_url": "https://github.com/mr-Native/PSWloader/releases/download/v1.3/PSWloader.elf",
       "checksum": "cd4a77c6bc94eceb71c80af9ef6a960b261502520cceafc7fe81e5b9a3aea397",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 173,
+      "github_stars": 174,
       "open_issues_count": 8,
       "repository_updated_at": "2026-11-30T19:28:48Z",
       "last_update_days": 0,
@@ -7516,6 +7516,44 @@
       "repository_updated_at": "2026-11-30T19:09:22Z",
       "last_update_days": 0,
       "last_update_months": 0.0
+    },
+    {
+      "name": "IZ2S",
+      "description": "PC setup panel and on-console application launcher for Nintendo Switch 2 that uses the Switch 1 cartridge of Civilization VII as its entry point, with LayeredFS game mods based on kaiHEN 20261128.1 and the bundled NX2 BreRun 0.8.14. Requires Switch 2 firmware 23.0.1 and the Civilization VII cartridge at version 1.0.0; the first wireless-lobby installation needs native Linux x64/ARM64 with a compatible Wi-Fi radio and your own Switch 1 prod.keys, and Windows, WSL and macOS are not supported installation targets. Distributed as IZ2S-0.4.0-linux.zip, which contains the matching SD archive, not as a direct NRO; the SmileBASIC 4 edition is maintained in the separate IZ2S-SB4 repository, and no keys, BIOS, games, saves or console-specific graphics cache are included.",
+      "repository_url": "https://github.com/byizmysh/IZ2S-Platform",
+      "category": "Homebrew & UI",
+      "author": "byizmysh",
+      "payload_available": false,
+      "version": "v0.4.0",
+      "last_update": "2026-11-30",
+      "package_filename": "IZ2S-0.4.0-linux.zip",
+      "package_url": "https://github.com/byizmysh/IZ2S-Platform/releases/download/v0.4.0/IZ2S-0.4.0-linux.zip",
+      "package_checksum": "11793c8840ecafc14573e6764a7c2308f7c398c17d413337f026b2ec52fe094c",
+      "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
+      "github_stars": 167,
+      "open_issues_count": 5,
+      "repository_updated_at": "2026-11-30T04:52:09Z",
+      "last_update_days": 0,
+      "last_update_months": 0.0
+    },
+    {
+      "name": "kaiHEN",
+      "description": "Homebrew environment and minimal custom firmware for Nintendo Switch 2 that starts HEN and its plugins, maps NROs into client processes with JIT support, opens the homebrew loader when a native game is started with R held, and provides LayeredFS game mods for Switch 2 and Switch 1 titles. The release warns that it is still a work in progress, grants full system access including the system NAND, and that malicious homebrew could brick the console permanently; a known issue hides file names with non-ASCII characters in folder listings, OunceShell and FTP. Distributed as kaiHEN-20261128.1.zip for the SD card root plus a devkitPro libkaihen package, not as a direct NRO or ELF payload.",
+      "repository_url": "https://github.com/ouncebrew/kaihen",
+      "category": "System & Jailbreak",
+      "author": "ouncebrew",
+      "payload_available": false,
+      "version": "20261128.1",
+      "last_update": "2026-11-28",
+      "package_filename": "kaiHEN-20261128.1.zip",
+      "package_url": "https://github.com/ouncebrew/kaihen/releases/download/20261128.1/kaiHEN-20261128.1.zip",
+      "package_checksum": "d053160eb39c56935cb1825719cc7e1d567a0d067a7a87a7e7419c4f132ed219",
+      "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
+      "github_stars": 451,
+      "open_issues_count": 23,
+      "repository_updated_at": "2026-11-29T06:14:41Z",
+      "last_update_days": 2,
+      "last_update_months": 0.1
     },
     {
       "name": "IZtwiNS2",
@@ -7660,9 +7698,9 @@
       "payload_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf",
       "checksum": "62458e07ec2dc84de3fd5aaa96cfa749a0d281f5bdcc1fd60e492db8cbfe88b6",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 602,
+      "github_stars": 604,
       "open_issues_count": 1,
-      "repository_updated_at": "2026-11-30T19:38:46Z",
+      "repository_updated_at": "2026-11-30T20:05:37Z",
       "last_update_days": 0,
       "last_update_months": 0.0
     },
@@ -7680,8 +7718,8 @@
       "checksum": "5482c22754c93d501d875e4a4f6608dd1659ec22399960d904dcd2ffa62afe1c",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
       "github_stars": 964,
-      "open_issues_count": 68,
-      "repository_updated_at": "2026-11-30T07:25:42Z",
+      "open_issues_count": 63,
+      "repository_updated_at": "2026-11-30T20:02:26Z",
       "last_update_days": 0,
       "last_update_months": 0.0
     },
@@ -7717,7 +7755,7 @@
       "payload_url": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch/releases/download/v1.00/GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
       "checksum": "50df3daebedb8455d03f5e00b344e9c3c3563c361d8314a550af7e1e2b091cf4",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 238,
+      "github_stars": 239,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-30T18:48:06Z",
       "last_update_days": 0,
@@ -7754,8 +7792,8 @@
       "discovered_at": "2026-11-30",
       "icon_key": "9ca6b69abe1d9d3ba356f2d7c16dc0eaafe69406df5b0fc7a7c9fd2ce28bcb87",
       "github_stars": 1,
-      "open_issues_count": 2,
-      "repository_updated_at": "2026-11-30T19:46:28Z"
+      "open_issues_count": 1,
+      "repository_updated_at": "2026-11-30T20:05:37Z"
     },
     {
       "name": "ps5-payloads",
@@ -7828,7 +7866,7 @@
       "icon_key": "8473c38fa8360c5030385ff26adb95999fa59fd16bf3a889aab6370e9ba84db1",
       "github_stars": 9,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-11-30T17:57:12Z"
+      "repository_updated_at": "2026-11-30T20:01:00Z"
     },
     {
       "name": "ps5-mypayloads — jonathanccox",
@@ -7998,19 +8036,6 @@
       "repository_updated_at": "2026-11-30T15:12:09Z"
     },
     {
-      "name": "Portal-Plus",
-      "description": "Standalone PS5 jailbreak portal, optional app installers and VPS DNS; follows Botty+ main packages",
-      "repository_url": "https://github.com/Portablelle/Portal-Plus",
-      "category": "PS5 Auto-discovered",
-      "author": "Portablelle",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-30",
-      "icon_key": "6edb20aaae48c77f26deffba45c1593fd25352ead9416b23ffbc03d582863c3d",
-      "github_stars": 2,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-11-30T14:15:10Z"
-    },
-    {
       "name": "KytyPS5",
       "description": "PlayStation 5 translation layer for Windows, Linux and macOS",
       "repository_url": "https://github.com/KytyPS5/KytyPS5",
@@ -8019,7 +8044,7 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-30",
       "icon_key": "04fc10ab0949aeb1f9285c2f27e9ab7b26cfb000b6d626f6953e81cbec5b2b13",
-      "github_stars": 12979,
+      "github_stars": 12980,
       "open_issues_count": 1080,
       "repository_updated_at": "2026-11-30T19:21:57Z"
     },
@@ -8032,7 +8057,7 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-30",
       "icon_key": "3bdae17aa6a23c91b3e074bd738c113d2e0576971b97cc0541001554c2ecd7f6",
-      "github_stars": 58,
+      "github_stars": 59,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-30T16:30:05Z"
     },
@@ -8074,6 +8099,19 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-30T15:59:53Z"
+    },
+    {
+      "name": "Portal-Plus",
+      "description": "Standalone PS5 jailbreak portal, optional app installers and VPS DNS; follows Botty+ main packages",
+      "repository_url": "https://github.com/Portablelle/Portal-Plus",
+      "category": "PS5 Auto-discovered",
+      "author": "Portablelle",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-30",
+      "icon_key": "6edb20aaae48c77f26deffba45c1593fd25352ead9416b23ffbc03d582863c3d",
+      "github_stars": 2,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-30T14:15:10Z"
     },
     {
       "name": "ps5-save-backup",
@@ -8423,6 +8461,32 @@
       "repository_updated_at": "2026-11-30T19:40:19Z"
     },
     {
+      "name": "ps5-lineageos",
+      "description": "https://t.me/lineage_prospero Unofficial LineageOS 24 Android TV port for the Sony PlayStation 5 Slim (prospero).",
+      "repository_url": "https://github.com/c8dhjp4tyv-bit/ps5-lineageos",
+      "category": "PS5 Auto-discovered",
+      "author": "c8dhjp4tyv-bit",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-30",
+      "icon_key": "e8d30bc8773926e25d836ccd7b4b83cb470a65a78f7c4f30bb801644bd136665",
+      "github_stars": 11,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-30T18:52:00Z"
+    },
+    {
+      "name": "wiki.ps5-linux.eu",
+      "description": "PS5 Linux Wiki",
+      "repository_url": "https://github.com/VivaLaVent/wiki.ps5-linux.eu",
+      "category": "PS5 Auto-discovered",
+      "author": "VivaLaVent",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-30",
+      "icon_key": "f07c0f6af10677b0c50ba30be549cc0c7a9945884365baf55631390b4edd5d8a",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-30T18:45:59Z"
+    },
+    {
       "name": "PS5-GTAVI-Emulation",
       "description": "An experimental PlayStation 5 emulation project focused on exploring the possibility of running Grand Theft Auto VI on Windows-based PCs.",
       "repository_url": "https://github.com/Planetaalternator/PS5-GTAVI-Emulation",
@@ -8445,7 +8509,7 @@
       "discovered_at": "2026-11-30",
       "icon_key": "212af449392c2dee77170575aa3bedb6ada197bb94802024f7a933532bc32192",
       "github_stars": 63399,
-      "open_issues_count": 2509,
+      "open_issues_count": 2510,
       "repository_updated_at": "2026-11-30T17:46:44Z"
     },
     {
@@ -9779,7 +9843,7 @@
       "version": "v1.1.1",
       "last_update": "2026-11-30",
       "checksum": "8990eeb7b90c5d740bed949bc4578288db2bda99c7eba328ce0afd463feccbd0",
-      "github_stars": 251,
+      "github_stars": 253,
       "open_issues_count": 20,
       "repository_updated_at": "2026-11-30T03:09:20Z",
       "last_update_days": 0,
