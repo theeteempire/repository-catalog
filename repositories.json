@@ -1,10 +1,10 @@
 {
   "name": "Repository Catalog",
   "schema_version": 2,
-  "generated_at": "2026-11-30T19:43:51+00:00",
+  "generated_at": "2026-11-30T19:57:32+00:00",
   "source": "https://raw.githubusercontent.com/nexgen999/PS5-Repository-List/main/json/repos-database.json",
-  "count": 689,
-  "payload_count": 703,
+  "count": 690,
+  "payload_count": 705,
   "icons_url": "https://theeteempire.github.io/repository-catalog/icons.json",
   "repositories": [
     {
@@ -20,9 +20,9 @@
       "payload_url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
       "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 593,
+      "github_stars": 596,
       "open_issues_count": 6,
-      "repository_updated_at": "2026-11-30T09:14:54Z",
+      "repository_updated_at": "2026-11-30T19:54:45Z",
       "last_update_days": 0,
       "last_update_months": 0.0
     },
@@ -1312,7 +1312,7 @@
       "icon_key": "ccc3dff8e8dea38d24afee501b8528e6b69f04c577f359b368bbb850d5b2c8b5",
       "github_stars": 260,
       "open_issues_count": 31,
-      "repository_updated_at": "2026-11-30T19:22:11Z"
+      "repository_updated_at": "2026-11-30T19:50:11Z"
     },
     {
       "name": "playden-auto-game-tester",
@@ -1996,7 +1996,7 @@
       "payload_url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
       "icon_key": "e802430190357ad25547fb2f90eca0c23b93f59e4be689c6982778714c1ac23e",
-      "github_stars": 891,
+      "github_stars": 893,
       "open_issues_count": 21,
       "repository_updated_at": "2026-11-30T14:54:32Z",
       "last_update_days": 0,
@@ -3260,7 +3260,7 @@
       "payload_url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "76321c9b0baa48801c9f7a9038e7850effa62d762bc107b124e44c614c7677de",
-      "github_stars": 191,
+      "github_stars": 192,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-29T19:50:10Z",
       "last_update_days": 1,
@@ -3648,7 +3648,7 @@
       "payload_filename": "ps5-linux-loader.elf",
       "payload_url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
-      "github_stars": 644,
+      "github_stars": 645,
       "open_issues_count": 20,
       "repository_updated_at": "2026-11-28T13:40:21Z",
       "last_update_days": 86,
@@ -3886,7 +3886,7 @@
       "payload_url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
       "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
       "github_stars": 633,
-      "open_issues_count": 4,
+      "open_issues_count": 5,
       "repository_updated_at": "2026-11-29T11:52:50Z",
       "last_update_days": 1,
       "last_update_months": 0.0
@@ -4448,7 +4448,7 @@
       "version": "v2.3.0",
       "last_update": "2026-11-30",
       "checksum": "ab2d2c8532fce7093bf161c46a432e72ef85c0fe2fe956621b40dd2ba7e5ac07",
-      "github_stars": 13,
+      "github_stars": 14,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-30T19:15:25Z",
       "last_update_days": 0,
@@ -5352,8 +5352,8 @@
       "last_update": "2026-10-19",
       "checksum": "c629d5d1f77ab39d4f7fb031d4f45e36a023c3bdf1dcbda159673e41a84a018a",
       "github_stars": 29,
-      "open_issues_count": 17,
-      "repository_updated_at": "2026-11-30T17:34:06Z",
+      "open_issues_count": 16,
+      "repository_updated_at": "2026-11-30T19:49:20Z",
       "last_update_days": 42,
       "last_update_months": 1.4
     },
@@ -5365,8 +5365,8 @@
       "author": "",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
       "github_stars": 29,
-      "open_issues_count": 17,
-      "repository_updated_at": "2026-11-30T17:34:06Z"
+      "open_issues_count": 16,
+      "repository_updated_at": "2026-11-30T19:49:20Z"
     },
     {
       "name": "ProsperoWeb",
@@ -5693,7 +5693,7 @@
       "author": "ChaosTheory1075",
       "icon_key": "dd0b561076bddd315a19eec3323b6f9cbf9775aa81eae65eb7682a70253b66e3",
       "github_stars": 20,
-      "open_issues_count": 2,
+      "open_issues_count": 3,
       "repository_updated_at": "2026-11-01T06:58:59Z"
     },
     {
@@ -6526,8 +6526,8 @@
       "author": "saschb2b",
       "icon_key": "6986b184787075bf5c998f31c0748129fc6058b40ce9b21c5ceebd3a512234d8",
       "github_stars": 51,
-      "open_issues_count": 21,
-      "repository_updated_at": "2026-11-30T19:30:48Z"
+      "open_issues_count": 20,
+      "repository_updated_at": "2026-11-30T19:47:51Z"
     },
     {
       "name": "MedievalTennis",
@@ -6793,7 +6793,7 @@
       "package_checksum": "3d077cec8d37600d388803fed1a4df6fe6d71d9121206fe830f6f098fc26979c",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
       "github_stars": 172,
-      "open_issues_count": 29,
+      "open_issues_count": 30,
       "repository_updated_at": "2026-11-30T09:30:00Z",
       "last_update_days": 21,
       "last_update_months": 0.7
@@ -7512,7 +7512,7 @@
       "checksum": "7f20c9753b75832042435b86b25039ddf82f49b8edea7a49cf94c5707f0fc30e",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
       "github_stars": 47,
-      "open_issues_count": 2,
+      "open_issues_count": 1,
       "repository_updated_at": "2026-11-30T19:09:22Z",
       "last_update_days": 0,
       "last_update_months": 0.0
@@ -7679,7 +7679,7 @@
       "payload_url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7.5/vi-patch.elf",
       "checksum": "5482c22754c93d501d875e4a4f6608dd1659ec22399960d904dcd2ffa62afe1c",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 963,
+      "github_stars": 964,
       "open_issues_count": 68,
       "repository_updated_at": "2026-11-30T07:25:42Z",
       "last_update_days": 0,
@@ -7705,6 +7705,46 @@
       "last_update_months": 1.6
     },
     {
+      "name": "GTA VI Arabic Patch",
+      "description": "Runtime Arabic localization patch for GTA VI on jailbroken PS5 consoles, a collaboration between 402 (0x-402) and h5d7r. It applies in memory before the game starts, redirecting the game's text lookup and font loading to an Arabic dictionary and font set instead of reinstalling or modifying the game package. The upstream README warns that the payload must be sent before entering the game, otherwise Arabic text appears as boxes or disappears, and it must be resent after every PS5 reboot; documented delivery methods are Hermes Link, PS5 Payload Manager (data/pldmgr/payloads) and the etaHEN ToolBox payload list (data/etaHEN/payloads). The v1.00 ELF is about 197 MiB and refuses to patch when the eboot signature does not match the expected game build. No firmware range or specific game build list is published; use the release package matching your game version. GPL-3.0; an independent project not affiliated with Rockstar Games or Take-Two Interactive.",
+      "repository_url": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch",
+      "category": "Game Tools & Mods",
+      "author": "0x-402",
+      "payload_available": true,
+      "version": "v1.00",
+      "last_update": "2026-11-30",
+      "payload_filename": "GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
+      "payload_url": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch/releases/download/v1.00/GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
+      "checksum": "50df3daebedb8455d03f5e00b344e9c3c3563c361d8314a550af7e1e2b091cf4",
+      "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
+      "github_stars": 238,
+      "open_issues_count": 1,
+      "repository_updated_at": "2026-11-30T18:48:06Z",
+      "last_update_days": 0,
+      "last_update_months": 0.0
+    },
+    {
+      "name": "wup-ps5",
+      "description": "Use a Wii U GamePad as a jailbroken PS5's screen and controller (wup-homebrew)",
+      "repository_url": "https://github.com/hadobedo/wup-ps5",
+      "category": "PS5 Auto-discovered",
+      "author": "hadobedo",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-30",
+      "icon_key": "f260f2d2d2f61ba2e7aa2b0a9c530d7c8b70df835ba0108975707ce11f508dee",
+      "payload_available": true,
+      "payload_filename": "wup-ps5.elf",
+      "payload_url": "https://github.com/hadobedo/wup-ps5/releases/download/v0.1.0/wup-ps5.elf",
+      "version": "v0.1.0",
+      "last_update": "2026-11-30",
+      "checksum": "cfe04c911f23d753429b3f25c8add2b4d16b1144873d0aa54fd722e2602db462",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-30T19:54:52Z",
+      "last_update_days": 0,
+      "last_update_months": 0.0
+    },
+    {
       "name": "ps5-bootc",
       "description": "bootc images (Bazzite, Aurora, Bluefin, ...) for the PlayStation 5",
       "repository_url": "https://github.com/eseiker/ps5-bootc",
@@ -7714,8 +7754,8 @@
       "discovered_at": "2026-11-30",
       "icon_key": "9ca6b69abe1d9d3ba356f2d7c16dc0eaafe69406df5b0fc7a7c9fd2ce28bcb87",
       "github_stars": 1,
-      "open_issues_count": 1,
-      "repository_updated_at": "2026-11-30T19:14:57Z"
+      "open_issues_count": 2,
+      "repository_updated_at": "2026-11-30T19:46:28Z"
     },
     {
       "name": "ps5-payloads",
@@ -7917,7 +7957,7 @@
       "payload_filename": "Prefbar_V0.3.1.elf",
       "payload_url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
       "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-      "github_stars": 141,
+      "github_stars": 142,
       "open_issues_count": 6,
       "repository_updated_at": "2026-11-30T15:15:26Z",
       "last_update_days": 6,
@@ -7969,19 +8009,6 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-30T14:15:10Z"
-    },
-    {
-      "name": "mis-payloads-ps5",
-      "description": "Automatically discovered PS5-related GitHub repository.",
-      "repository_url": "https://github.com/cacharrearconjuan/mis-payloads-ps5",
-      "category": "PS5 Auto-discovered",
-      "author": "cacharrearconjuan",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-30",
-      "icon_key": "f34bd895720b9fd6c1a8a512ff79826b2b9a0921ad61be80921ae591498a7f78",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-11-30T14:04:50Z"
     },
     {
       "name": "KytyPS5",
@@ -8062,6 +8089,19 @@
       "repository_updated_at": "2026-11-30T13:29:40Z"
     },
     {
+      "name": "zstd-catalog",
+      "description": "Catalogo comunitario del grupo \"PS5 jailbreak 1.xx 14.10 en español\"",
+      "repository_url": "https://github.com/FrancoVoid9/zstd-catalog",
+      "category": "PS5 Auto-discovered",
+      "author": "FrancoVoid9",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-11-30",
+      "icon_key": "97abf27bd0ce605d2af3595c84ec26acf3c8a8b300b787a6d97ab396790f33f4",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-11-30T19:16:18Z"
+    },
+    {
       "name": "save-garage — NotHGM",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
       "repository_url": "https://github.com/NotHGM/save-garage",
@@ -8071,7 +8111,7 @@
       "discovered_at": "2026-11-30",
       "icon_key": "38fd12a2f2ac56433007454033b671459ccc75981edc1b85d9c10f69a1d8969d",
       "github_stars": 36,
-      "open_issues_count": 4,
+      "open_issues_count": 5,
       "repository_updated_at": "2026-11-30T19:22:32Z"
     },
     {
@@ -8086,19 +8126,6 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-30T18:55:09Z"
-    },
-    {
-      "name": "zstd-catalog",
-      "description": "Catalogo comunitario del grupo \"PS5 jailbreak 1.xx 14.10 en español\"",
-      "repository_url": "https://github.com/FrancoVoid9/zstd-catalog",
-      "category": "PS5 Auto-discovered",
-      "author": "FrancoVoid9",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-11-30",
-      "icon_key": "97abf27bd0ce605d2af3595c84ec26acf3c8a8b300b787a6d97ab396790f33f4",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-11-30T19:16:18Z"
     },
     {
       "name": "save-garage — HelloMoon-1",
@@ -8383,25 +8410,17 @@
       "repository_updated_at": "2026-11-30T10:08:03Z"
     },
     {
-      "name": "wup-ps5",
-      "description": "Use a Wii U GamePad as a jailbroken PS5's screen and controller (wup-homebrew)",
-      "repository_url": "https://github.com/hadobedo/wup-ps5",
+      "name": "PS5-60FPS-Patch-For-GTAVI",
+      "description": "A patch that unlocks a smooth 60FPS performance mode in GTA VI on PlayStation 5 consoles.",
+      "repository_url": "https://github.com/Loudibnadapter/PS5-60FPS-Patch-For-GTAVI",
       "category": "PS5 Auto-discovered",
-      "author": "hadobedo",
+      "author": "Loudibnadapter",
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-30",
-      "icon_key": "f260f2d2d2f61ba2e7aa2b0a9c530d7c8b70df835ba0108975707ce11f508dee",
-      "payload_available": true,
-      "payload_filename": "wup-ps5.elf",
-      "payload_url": "https://github.com/hadobedo/wup-ps5/releases/download/v0.1.0/wup-ps5.elf",
-      "version": "v0.1.0",
-      "last_update": "2026-11-30",
-      "checksum": "cfe04c911f23d753429b3f25c8add2b4d16b1144873d0aa54fd722e2602db462",
-      "github_stars": 0,
+      "icon_key": "227935514d42722df90edc1e40f485f2edc8b13cf4aab085aafe3aab2c0bfef4",
+      "github_stars": 1,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-11-30T19:39:26Z",
-      "last_update_days": 0,
-      "last_update_months": 0.0
+      "repository_updated_at": "2026-11-30T19:40:19Z"
     },
     {
       "name": "PS5-GTAVI-Emulation",
@@ -8425,7 +8444,7 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-11-30",
       "icon_key": "212af449392c2dee77170575aa3bedb6ada197bb94802024f7a933532bc32192",
-      "github_stars": 63397,
+      "github_stars": 63399,
       "open_issues_count": 2509,
       "repository_updated_at": "2026-11-30T17:46:44Z"
     },
@@ -9760,7 +9779,7 @@
       "version": "v1.1.1",
       "last_update": "2026-11-30",
       "checksum": "8990eeb7b90c5d740bed949bc4578288db2bda99c7eba328ce0afd463feccbd0",
-      "github_stars": 249,
+      "github_stars": 251,
       "open_issues_count": 20,
       "repository_updated_at": "2026-11-30T03:09:20Z",
       "last_update_days": 0,
