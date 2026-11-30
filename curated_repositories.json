@@ -925,6 +925,19 @@
       "last_update": "2026-11-25"
     },
     {
+      "name": "NX2 BreRun",
+      "description": "Homebrew launcher for Nintendo Switch 2 that runs Switch 2 game backups in NUP format, single-file or split, through a direct loader, and Switch 1 backups in NSZ, NSP and XCI through LayeredFS. Install as an NRO under kaiHEN / Homebrew Menu at SD:/switch/nx2-brerun/nx2-brerun.nro or under IZ2S at SD:/iz2s/modules/nx2-brerun/nx2-brerun.nro. Native Switch 1 launching requires an active LayeredFS session from IZ2S 0.4.0+ or kaiHEN 20261128.1+, a user-supplied donor game and prod.keys; the compatibility mode is experimental and only a limited set of titles has been tested. v0.8.15 restores the direct NUP launch path and the post-launch handoff to the homebrew loader, and applies to single-file and split NUPs opened from the library or the file browser. The 0.8.15 NRO is the combined build with Switch 1 support; the repository LICENSE contains third-party notices.",
+      "repository_url": "https://github.com/byizmysh/nx2-brerun",
+      "category": "Homebrew & UI",
+      "author": "byizmysh",
+      "payload_available": true,
+      "version": "v0.8.15",
+      "last_update": "2026-11-30",
+      "payload_filename": "nx2-brerun-v0.8.15.nro",
+      "payload_url": "https://github.com/byizmysh/nx2-brerun/releases/download/v0.8.15/nx2-brerun-v0.8.15.nro",
+      "checksum": "7f20c9753b75832042435b86b25039ddf82f49b8edea7a49cf94c5707f0fc30e"
+    },
+    {
       "name": "IZtwiNS2",
       "description": "Twitch client for Nintendo Switch 2, distributed as a native IZ2S IZA and as a KaiHEN NRO build. The NRO is directly launchable under kaiHEN; the IZA build requires an IZ2S-compatible launcher.",
       "repository_url": "https://github.com/byizmysh/IZtwiNS2",
