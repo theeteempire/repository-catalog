@@ -688,6 +688,32 @@
       "category": "Game Tools & Mods",
       "checksum": "8990eeb7b90c5d740bed949bc4578288db2bda99c7eba328ce0afd463feccbd0",
       "id": "lilpez-lpz-framegen-v1.1.1"
+    },
+    {
+      "name": "GTAVIAR",
+      "filename": "GTA_AR_all.elf",
+      "url": "https://github.com/re4re43/GTAVIAR/releases/download/6/GTA_AR_all.elf",
+      "source": "https://github.com/re4re43/GTAVIAR/releases",
+      "source_direct": "https://github.com/re4re43/GTAVIAR/releases/download/6/GTA_AR_all.elf",
+      "description": "Unofficial Arabic localization payload for GTA VI on a jailbroken/modded PS5 by re4re43. This release 6 all-in-one build is described upstream as combining Arabic localization with 60 FPS, weather, crash, and clothing patches. Use it through PS5 Payload Manager: close GTA VI, load the ELF, then start the game; for updates, close the game, load the new ELF, and relaunch. The repository publishes multiple variant ELFs (weather-only, 60 FPS integrated, LPZ-compatible, etc.), so choose the asset that matches the variant you need and read its release notes. No source code, license, supported firmware range, or tested game build list is published in the repository metadata; compatibility is not independently verified beyond the release asset itself. Not affiliated with Rockstar Games or Take-Two Interactive.",
+      "last_update": "2026-12-02",
+      "version": "6",
+      "category": "Game Tools & Mods",
+      "checksum": "7740e873bb11e1e43e0510af28174d635af7367b3828b5868622024685b82190",
+      "id": "re4re43-gtaviar-v6-all"
+    },
+    {
+      "name": "GTAVIAR",
+      "filename": "GTA_AR_Weather_only.elf",
+      "url": "https://github.com/re4re43/GTAVIAR/releases/download/7/GTA_AR_Weather_only.elf",
+      "source": "https://github.com/re4re43/GTAVIAR/releases",
+      "source_direct": "https://github.com/re4re43/GTAVIAR/releases/download/7/GTA_AR_Weather_only.elf",
+      "description": "Unofficial GTA VI Arabic localization variant for jailbroken/modded PS5 by re4re43. Release 7 is described upstream as a weather-only patch build (\"البايلود مع باتش تصحيح الطقس فقط\"). Use it through PS5 Payload Manager: close GTA VI, load the ELF, then start the game; for updates, close the game, load the new ELF, and relaunch. This is a different variant from the project's all-in-one/60 FPS/LPZ builds; select the release asset that matches the patch set you want. No source code, license, supported firmware range, or tested game build list is published in the repository metadata; compatibility is not independently verified beyond the release asset itself. Not affiliated with Rockstar Games or Take-Two Interactive.",
+      "last_update": "2026-12-02",
+      "version": "7",
+      "category": "Game Tools & Mods",
+      "checksum": "a8a4a7c758daa096666c3f5ff89ba34e18ac631a213977905c73fac321d322ca",
+      "id": "re4re43-gtaviar-v7-weather-only"
     }
   ]
 }

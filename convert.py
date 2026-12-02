@@ -1346,6 +1346,54 @@ def main() -> int:
     # so this stays compatible with its current UI without requiring a client-side schema change.
     mark_recently_added_payloads(payloads, previous_payloads)
 
+    if not payloads:
+        print("ERROR: no direct ELF assets found; refusing to publish empty PLDMGR feed.", file=sys.stderr)
+        return 4
+
+    # Guard against catastrophic feed shrinkage caused by an upstream mirror/feed outage
+    # or schema change. Publishing a tiny feed would silently wipe the live catalog.
+    baseline_payloads = list(previous_payloads)
+    try:
+        live_feed = download_json(CATALOG_FEED_URL)
+        live_items = live_feed.get("payloads", []) if isinstance(live_feed, dict) else []
+        if isinstance(live_items, list) and len(live_items) > len(baseline_payloads):
+            baseline_payloads = [dict(item) for item in live_items if isinstance(item, dict)]
+            print(f"Using live catalog as payload baseline ({len(baseline_payloads)} entries).")
+    except Exception as exc:
+        print(f"NOTICE: could not load live catalog baseline: {exc}", file=sys.stderr)
+
+    previous_payload_count = len(baseline_payloads)
+    min_expected_payloads = max(50, int(previous_payload_count * 0.6)) if previous_payload_count >= 100 else 0
+    if previous_payload_count >= 100 and len(payloads) < min_expected_payloads:
+        existing_urls = {str(p.get("url") or "").strip() for p in payloads}
+        restored = 0
+        for item in baseline_payloads:
+            url = str(item.get("url") or "").strip()
+            if not url or url in existing_urls or not is_direct_asset_url(url):
+                continue
+            if is_excluded_payload(item):
+                continue
+            restored_item = dict(item)
+            if isinstance(restored_item.get("icon_key"), str) and restored_item["icon_key"] not in icons:
+                restored_item.pop("icon_key", None)
+            payloads.append(restored_item)
+            existing_urls.add(url)
+            restored += 1
+        if restored:
+            print(
+                f"WARNING: payload count dropped from {previous_payload_count} to "
+                f"{len(payloads) - restored}; restored {restored} entries from baseline catalog.",
+                file=sys.stderr,
+            )
+        if len(payloads) < min_expected_payloads:
+            print(
+                f"ERROR: payload count dropped from {previous_payload_count} to {len(payloads)}; "
+                f"refusing to overwrite catalog (minimum expected {min_expected_payloads}). "
+                "Check upstream mirrors/feeds before publishing.",
+                file=sys.stderr,
+            )
+            return 9
+
     # Ensure every entry has a useful category and a valid icon mapping.
     repository_by_name = {
         canonical_repo(record.get("repository_url")).lower(): record
@@ -1370,10 +1418,6 @@ def main() -> int:
             else:
                 print(f"ERROR: payload has no valid icon mapping: {payload.get('name')} ({payload.get('source')})", file=sys.stderr)
                 return 8
-
-    if not payloads:
-        print("ERROR: no direct ELF assets found; refusing to publish empty PLDMGR feed.", file=sys.stderr)
-        return 4
 
     # Ensure repositories on custom forges also have a valid icon entry.
     fallback_svg = (

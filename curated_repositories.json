@@ -1271,6 +1271,19 @@
       "payload_filename": "lpz_framegen.elf",
       "payload_url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf",
       "checksum": "8990eeb7b90c5d740bed949bc4578288db2bda99c7eba328ce0afd463feccbd0"
+    },
+    {
+      "name": "GTAVIAR",
+      "description": "Unofficial Arabic localization payloads for GTA VI on a jailbroken/modded PS5, published by re4re43. The project distributes direct ELF release assets through GitHub Releases; the repository itself contains only minimal README instructions. Upstream usage: close GTA VI, open Payload Manager on the local network, upload/load the chosen ELF, then launch GTA VI; for updates, close the game, load the new ELF, and relaunch. The releases include multiple variants with different scopes (for example, all-in-one, weather-only, 60 FPS integrated, and LPZ-compatible builds), so users should read the specific release notes before choosing an asset. No source code, license, supported firmware range, or tested game build list is published in the repository metadata; treat compatibility claims as release-specific and unverified beyond the published asset names/notes. Independent project, not affiliated with Rockstar Games or Take-Two Interactive.",
+      "repository_url": "https://github.com/re4re43/GTAVIAR",
+      "category": "Game Tools & Mods",
+      "author": "re4re43",
+      "payload_available": true,
+      "version": "6",
+      "last_update": "2026-12-02",
+      "payload_filename": "GTA_AR_all.elf",
+      "payload_url": "https://github.com/re4re43/GTAVIAR/releases/download/6/GTA_AR_all.elf",
+      "checksum": "7740e873bb11e1e43e0510af28174d635af7367b3828b5868622024685b82190"
     }
   ]
 }
