@@ -1285,14 +1285,24 @@ def main() -> int:
 
     # PLDMGR needs stable unique item IDs; names alone collide when a project
     # publishes multiple ELF assets, which can collapse entries in the UI.
+    # Keep IDs stable across version updates so clients treat a refreshed asset as
+    # the same payload, not a deleted+new item.
     used_ids: set[str] = set()
     for payload in payloads:
         repo_name = canonical_repo(payload.get("source")) or canonical_repo(payload.get("source_direct")) or ""
+        stable_repo, stable_file = payload_identity(payload)
+        if not stable_repo:
+            stable_repo = repo_name.lower()
+        if not stable_file:
+            stable_file = payload_slug(str(payload.get("filename") or "").rsplit("/", 1)[-1].removesuffix(".elf"))
+        base_name = re.sub(r"\s*[·•]\s*NEW\s*$", "", str(payload.get("name") or ""), flags=re.I)
+        base_name = re.sub(r"\s+—\s+.*$", "", base_name).strip()
         file_slug = payload_slug(str(payload.get("filename") or "").rsplit("/", 1)[-1].removesuffix(".elf"))
-        digest = hashlib.sha256((repo_name.lower() + "|" + str(payload.get("filename") or "") + "|" + str(payload.get("url") or "")).encode("utf-8")).hexdigest()[:8]
-        item_id = (payload_slug(payload.get("name")) + "-" + file_slug + "-" + digest)[:120]
+        digest = hashlib.sha256((stable_repo + "|" + stable_file).encode("utf-8")).hexdigest()[:12]
+        item_id = (payload_slug(base_name) + "-" + file_slug + "-" + digest)[:120]
         if item_id in used_ids:
-            item_id = item_id[:110] + "-" + digest
+            url_digest = hashlib.sha256(str(payload.get("url") or "").encode("utf-8")).hexdigest()[:12]
+            item_id = (payload_slug(base_name) + "-" + file_slug + "-" + url_digest)[:120]
         used_ids.add(item_id)
         payload["id"] = item_id
 
