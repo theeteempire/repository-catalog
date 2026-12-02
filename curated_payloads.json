@@ -653,15 +653,15 @@
     {
       "name": "Kstuff-ng",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
-      "description": "Kernel patch payload for jailbroken PS5 and a redesigned continuation of kstuff, based on sleirsgoevy's bd-jb work. It installs kernel and ShellCore patches, adds an FPKG manager with mount and resume handling, and includes an r0gdb/GDB stub plus a ShellUI patch. The v1.00 beta release notes claim firmware 1.00-13.60 support and FPKG support on firmware 12.00-13.60; unsupported firmware is rejected. Load it with an ELF payload loader that supplies payload arguments, such as elfldr. GPL-3.0; the repository has no README, so the release notes and source are the available documentation. SHA256 verified against the published kstuff.elf asset. Prioritized permanently in this catalog.",
-      "last_update": "2026-11-30",
-      "version": "v1.00",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "description": "Kernel patch payload for jailbroken PS5 and a redesigned continuation of kstuff, based on sleirsgoevy's bd-jb work. It installs kernel and ShellCore patches, adds an FPKG manager with mount and resume handling, and includes an r0gdb/GDB stub plus a ShellUI patch. Upstream v1.02 release notes claim firmware 1.00-13.60 support, add Devkit/Testkit support, and fix a v1.01 SELF-launch regression. Unsupported firmware is rejected. Load it with an ELF payload loader that supplies payload arguments, such as elfldr. GPL-3.0; the repository has no README, so the release notes and source are the available documentation. SHA256 verified against the published kstuff.elf asset. Prioritized permanently in this catalog.",
+      "last_update": "2026-12-02",
+      "version": "v1.02",
       "category": "System & Jailbreak",
-      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
-      "id": "echostretch-kstuff-ng-v1.00"
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
+      "id": "echostretch-kstuff-ng-v1.02"
     },
     {
       "name": "GTA VI Arabic Patch",
@@ -679,15 +679,15 @@
     {
       "name": "LPZ Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.1/lpz_framegen.elf",
       "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
-      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf",
-      "description": "Single-file frame-generation payload for GTA VI on a jailbroken base PS5 (not PS5 Pro). It leaves the game at its locked 30 FPS and inserts a MihawkGen-generated frame between real frames for 60 FPS output; a Guard pass uses the game's motion vectors and depth to replace wrong generated pixels and keeps the HUD, minimap and subtitles sharp. Requires kstuff, elfldr on port 9021 and PS5 Payload Manager autoload, loaded after kstuff and elfldr, with a reboot and the game started only after the payload. Tested only on firmware 13.60 with GTA VI PPSA38500 v01.002.001; other regions and versions are untested and likely fail, and HDR must be off on a 60 Hz display. It sets internal resolution to 60% (50-67% adjustable), disables motion blur, defaults to Performance shadows and volumetrics and applies close-crash CE-108255-1 and weather fixes only when game bytes match. Do not run another FPS unlocker with it. Menu L1+R1+Right, toggle L1+R1+Left; config and logs under /data/lpz/. v1.1.1 falls back to Balanced with a notification after a mode crash. GPL-3.0-or-later.",
-      "last_update": "2026-11-30",
-      "version": "v1.1.1",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.1/lpz_framegen.elf",
+      "description": "Single-file frame-generation payload for GTA VI (PPSA38500) on a jailbroken base PS5 (not PS5 Pro). It leaves the game at its locked 30 FPS and inserts a MihawkGen-generated frame between real frames for 60 FPS output; a Guard pass uses the game's motion vectors and depth to replace wrong generated pixels and keeps the HUD, minimap and subtitles sharp. Requires kstuff, elfldr on port 9021 and PS5 Payload Manager autoload, loaded after kstuff and elfldr, with a reboot and the game started only after the payload. Tested on firmware 13.60 with GTA VI PPSA38500 v01.002.001; other regions and versions are untested and likely fail, and HDR must be off on a 60 Hz display. Do not run another FPS unlocker with it. Menu L1+R1+Right, toggle L1+R1+Left; config and logs under /data/lpz/. v1.3.1 fixes a freeze when VI-Patch \"Skip intro logos\" is used, makes game-close handling safer, and cleans up the FPS counter. GPL-3.0-or-later.",
+      "last_update": "2026-12-02",
+      "version": "v1.3.1",
       "category": "Game Tools & Mods",
-      "checksum": "8990eeb7b90c5d740bed949bc4578288db2bda99c7eba328ce0afd463feccbd0",
-      "id": "lilpez-lpz-framegen-v1.1.1"
+      "checksum": "7d9d2e454d90d6eb76488b67c1369942edaff8e829d6737ef3fbf8db7bb74ae5",
+      "id": "lilpez-lpz-framegen-v1.3.1"
     },
     {
       "name": "GTAVIAR",
@@ -714,6 +714,32 @@
       "category": "Game Tools & Mods",
       "checksum": "a8a4a7c758daa096666c3f5ff89ba34e18ac631a213977905c73fac321d322ca",
       "id": "re4re43-gtaviar-v7-weather-only"
+    },
+    {
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "description": "Automated background auto-mounter payload for jailbroken PS5. Detects, mounts, and installs game dumps from internal/external storage, supporting UFS (.ffpkg), exFAT (.exfat), PFS (.ffpfs), and nested compressed PFS (.ffpfsc). Upstream states compatibility with jailbroken PS5 firmwares running Kstuff-lite v1.07+ and warns that mounting images can cause shutdown problems/data corruption on internal drives depending on factors such as firmware version. PFS support is experimental; configuration lives in /data/shadowmount/config.ini. GPL-3.0.",
+      "last_update": "2026-11-08",
+      "version": "1.7beta12",
+      "category": "Utilities & Tools",
+      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "id": "drakmor-shadowmountplus-1.7beta12"
+    },
+    {
+      "name": "ps5-mvfg",
+      "filename": "mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/mvfg120.elf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/mvfg120.elf",
+      "description": "PS5 Pro frame-generation payload (v0.8) by Swordpdf. Runs 40->120 FPS at 120 Hz or 30->60 at 60 Hz in supported games, with MOTION/LSFG/FSR3/HYBRID generators and SDR/HDR support as documented upstream. Requires your own Lossless Scaling 3.2.2.0 Lossless.dll at /data/ps5-lsfg/Lossless.dll for LSFG modes; ShadowMount+ may be needed depending on /data access. Upstream notes game/firmware-specific hooks/calibration (tested primarily against PPSA38500) and that HDR/base-PS5 behavior varies; read release notes before use. GPL-3.0-or-later.",
+      "last_update": "2026-12-02",
+      "version": "v0.8",
+      "category": "Game Tools & Mods",
+      "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c",
+      "id": "swordpdf-ps5-mvfg-v0.8-mvfg120"
     }
   ]
 }
