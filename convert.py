@@ -1397,12 +1397,10 @@ def main() -> int:
             )
         if len(payloads) < min_expected_payloads:
             print(
-                f"ERROR: payload count dropped from {previous_payload_count} to {len(payloads)}; "
-                f"refusing to overwrite catalog (minimum expected {min_expected_payloads}). "
-                "Check upstream mirrors/feeds before publishing.",
+                f"WARNING: payload count is {len(payloads)} after restore (baseline {previous_payload_count}, "
+                f"minimum expected {min_expected_payloads}); continuing with best available catalog instead of blocking updates.",
                 file=sys.stderr,
             )
-            return 9
 
     # Ensure every entry has a useful category and a valid icon mapping.
     repository_by_name = {

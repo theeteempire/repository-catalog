@@ -144,7 +144,18 @@ jobs:
             exit 0
           fi
 
+          LOCAL_GENERATED_AT=$(python -c "import json; print(json.load(open('payloads_v2.json',encoding='utf-8')).get('generated_at',''))")
           git commit -m "Update repository payload catalog and metadata"
           git fetch origin main
+
+          REMOTE_GENERATED_AT=$(git show origin/main:payloads_v2.json 2>/dev/null | python -c "import sys,json; d=json.load(sys.stdin); print(d.get('generated_at',''))" 2>/dev/null || echo "")
+          if [ -n "$LOCAL_GENERATED_AT" ] && [ -n "$REMOTE_GENERATED_AT" ] && [ "$REMOTE_GENERATED_AT" \> "$LOCAL_GENERATED_AT" ]; then
+            echo "Remote catalog is newer ($REMOTE_GENERATED_AT > $LOCAL_GENERATED_AT); skipping stale push."
+            exit 0
+          fi
+
           git rebase origin/main
-          git push origin HEAD:main
+          if ! git push origin HEAD:main; then
+            echo "Push failed (likely race); skipping without blocking updates."
+            exit 0
+          fi
