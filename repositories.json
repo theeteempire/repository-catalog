@@ -1,9 +1,9 @@
 {
   "name": "Repository Catalog",
   "schema_version": 2,
-  "generated_at": "2026-12-02T23:37:27+00:00",
+  "generated_at": "2026-12-03T00:05:39+00:00",
   "source": "https://raw.githubusercontent.com/nexgen999/PS5-Repository-List/main/json/repos-database.json",
-  "count": 729,
+  "count": 726,
   "payload_count": 694,
   "icons_url": "https://theeteempire.github.io/repository-catalog/icons.json",
   "repositories": [
@@ -23,7 +23,7 @@
       "github_stars": 969,
       "open_issues_count": 15,
       "repository_updated_at": "2026-12-02T00:31:12Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -2757,7 +2757,7 @@
       "category": "Repositories",
       "author": "meta",
       "icon_key": "739403e3e9c4863d91065b08e17bd05d5feba828b41d354944997adf1db8d34e",
-      "github_stars": 28432,
+      "github_stars": 28433,
       "open_issues_count": 368,
       "repository_updated_at": "2026-12-02T22:57:56Z"
     },
@@ -3133,7 +3133,7 @@
       "icon_key": "e97910fcda346d6035f622df04b24b074eaa8f77ba7026cfc7cbb8cd86e73db4",
       "github_stars": 141,
       "open_issues_count": 11,
-      "repository_updated_at": "2026-12-02T23:25:38Z"
+      "repository_updated_at": "2026-12-02T23:59:02Z"
     },
     {
       "name": "PS5-Custom-Tool-Manager-",
@@ -4138,7 +4138,7 @@
       "github_stars": 6,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-21T22:33:36Z",
-      "last_update_days": 42,
+      "last_update_days": 43,
       "last_update_months": 1.4
     },
     {
@@ -4179,8 +4179,8 @@
       "github_stars": 45,
       "open_issues_count": 4,
       "repository_updated_at": "2026-11-13T01:53:17Z",
-      "last_update_days": 19,
-      "last_update_months": 0.6
+      "last_update_days": 20,
+      "last_update_months": 0.7
     },
     {
       "name": "MirrorPSX",
@@ -4198,8 +4198,8 @@
       "github_stars": 4,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-07T00:52:51Z",
-      "last_update_days": 25,
-      "last_update_months": 0.8
+      "last_update_days": 26,
+      "last_update_months": 0.9
     },
     {
       "name": "PkgToolBox",
@@ -4228,7 +4228,7 @@
       "github_stars": 17,
       "open_issues_count": 3,
       "repository_updated_at": "2026-11-30T06:00:40Z",
-      "last_update_days": 8,
+      "last_update_days": 9,
       "last_update_months": 0.3
     },
     {
@@ -4247,7 +4247,7 @@
       "github_stars": 6,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-02T19:23:25Z",
-      "last_update_days": 30,
+      "last_update_days": 31,
       "last_update_months": 1.0
     },
     {
@@ -4266,7 +4266,7 @@
       "github_stars": 144,
       "open_issues_count": 2,
       "repository_updated_at": "2026-11-27T12:11:03Z",
-      "last_update_days": 5,
+      "last_update_days": 6,
       "last_update_months": 0.2
     },
     {
@@ -4296,7 +4296,7 @@
       "github_stars": 60,
       "open_issues_count": 8,
       "repository_updated_at": "2026-10-18T20:54:26Z",
-      "last_update_days": 45,
+      "last_update_days": 46,
       "last_update_months": 1.5
     },
     {
@@ -4315,7 +4315,7 @@
       "github_stars": 10,
       "open_issues_count": 0,
       "repository_updated_at": "2026-09-29T02:29:36Z",
-      "last_update_days": 64,
+      "last_update_days": 65,
       "last_update_months": 2.1
     },
     {
@@ -4345,8 +4345,8 @@
       "github_stars": 5,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-26T23:12:00Z",
-      "last_update_days": 62,
-      "last_update_months": 2.0
+      "last_update_days": 63,
+      "last_update_months": 2.1
     },
     {
       "name": "ChronicLoader-PS5-Payload",
@@ -4364,7 +4364,7 @@
       "github_stars": 20,
       "open_issues_count": 3,
       "repository_updated_at": "2026-11-26T23:13:27Z",
-      "last_update_days": 239,
+      "last_update_days": 240,
       "last_update_months": 7.9
     },
     {
@@ -4383,8 +4383,8 @@
       "github_stars": 10,
       "open_issues_count": 4,
       "repository_updated_at": "2026-11-26T23:18:06Z",
-      "last_update_days": 138,
-      "last_update_months": 4.5
+      "last_update_days": 139,
+      "last_update_months": 4.6
     },
     {
       "name": "ps-game-state-lib",
@@ -4402,7 +4402,7 @@
       "github_stars": 8,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-26T23:18:08Z",
-      "last_update_days": 143,
+      "last_update_days": 144,
       "last_update_months": 4.7
     },
     {
@@ -4432,7 +4432,7 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-26T23:12:46Z",
-      "last_update_days": 174,
+      "last_update_days": 175,
       "last_update_months": 5.7
     },
     {
@@ -4451,7 +4451,7 @@
       "github_stars": 13,
       "open_issues_count": 2,
       "repository_updated_at": "2026-11-26T23:11:53Z",
-      "last_update_days": 55,
+      "last_update_days": 56,
       "last_update_months": 1.8
     },
     {
@@ -4470,8 +4470,8 @@
       "github_stars": 24,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T22:14:59Z",
-      "last_update_days": 1,
-      "last_update_months": 0.0
+      "last_update_days": 2,
+      "last_update_months": 0.1
     },
     {
       "name": "PS5-Dump-Image-Converter",
@@ -4500,8 +4500,8 @@
       "github_stars": 15,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-01T09:35:58Z",
-      "last_update_days": 1,
-      "last_update_months": 0.0
+      "last_update_days": 2,
+      "last_update_months": 0.1
     },
     {
       "name": "kabuki-ps5",
@@ -4519,7 +4519,7 @@
       "github_stars": 24,
       "open_issues_count": 3,
       "repository_updated_at": "2026-10-17T09:15:12Z",
-      "last_update_days": 46,
+      "last_update_days": 47,
       "last_update_months": 1.5
     },
     {
@@ -4538,7 +4538,7 @@
       "github_stars": 23,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-30T14:05:18Z",
-      "last_update_days": 2,
+      "last_update_days": 3,
       "last_update_months": 0.1
     },
     {
@@ -4568,7 +4568,7 @@
       "github_stars": 19,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T20:24:07Z",
-      "last_update_days": 3,
+      "last_update_days": 4,
       "last_update_months": 0.1
     },
     {
@@ -4605,7 +4605,7 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-11T19:18:26Z",
-      "last_update_days": 52,
+      "last_update_days": 53,
       "last_update_months": 1.7
     },
     {
@@ -4624,8 +4624,8 @@
       "github_stars": 19,
       "open_issues_count": 2,
       "repository_updated_at": "2026-11-04T09:42:35Z",
-      "last_update_days": 28,
-      "last_update_months": 0.9
+      "last_update_days": 29,
+      "last_update_months": 1.0
     },
     {
       "name": "PS5SX2",
@@ -4646,7 +4646,7 @@
       "github_stars": 1725,
       "open_issues_count": 34,
       "repository_updated_at": "2026-11-29T13:48:48Z",
-      "last_update_days": 3,
+      "last_update_days": 4,
       "last_update_months": 0.1
     },
     {
@@ -4668,7 +4668,7 @@
       "author": "TeeKay87",
       "icon_key": "5ffc5d7561e518519163b3c9f9e40a87e2f4b91905e070ae079f0cf57920d6cc",
       "github_stars": 350,
-      "open_issues_count": 111,
+      "open_issues_count": 112,
       "repository_updated_at": "2026-12-02T14:16:47Z"
     },
     {
@@ -4742,8 +4742,8 @@
       "github_stars": 53,
       "open_issues_count": 3,
       "repository_updated_at": "2026-10-16T07:02:08Z",
-      "last_update_days": 47,
-      "last_update_months": 1.5
+      "last_update_days": 48,
+      "last_update_months": 1.6
     },
     {
       "name": "PS5-MultiBoot — TheRealRexo/PS5-Linux-Loader",
@@ -4772,8 +4772,8 @@
       "github_stars": 125,
       "open_issues_count": 0,
       "repository_updated_at": "2026-09-06T17:42:27Z",
-      "last_update_days": 95,
-      "last_update_months": 3.1
+      "last_update_days": 96,
+      "last_update_months": 3.2
     },
     {
       "name": "psp5",
@@ -4868,7 +4868,7 @@
       "github_stars": 647,
       "open_issues_count": 3,
       "repository_updated_at": "2026-12-02T09:36:28Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -4909,7 +4909,7 @@
       "github_stars": 55,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-02T22:50:19Z",
-      "last_update_days": 39,
+      "last_update_days": 40,
       "last_update_months": 1.3
     },
     {
@@ -4928,7 +4928,7 @@
       "github_stars": 23,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-21T15:11:22Z",
-      "last_update_days": 20,
+      "last_update_days": 21,
       "last_update_months": 0.7
     },
     {
@@ -4947,8 +4947,8 @@
       "github_stars": 3,
       "open_issues_count": 1,
       "repository_updated_at": "2026-10-23T17:48:30Z",
-      "last_update_days": 50,
-      "last_update_months": 1.6
+      "last_update_days": 51,
+      "last_update_months": 1.7
     },
     {
       "name": "HearBridge-PS5",
@@ -4966,8 +4966,8 @@
       "github_stars": 239,
       "open_issues_count": 10,
       "repository_updated_at": "2026-11-19T20:12:01Z",
-      "last_update_days": 13,
-      "last_update_months": 0.4
+      "last_update_days": 14,
+      "last_update_months": 0.5
     },
     {
       "name": "wk-store",
@@ -4996,7 +4996,7 @@
       "github_stars": 49,
       "open_issues_count": 4,
       "repository_updated_at": "2026-11-18T15:24:27Z",
-      "last_update_days": 14,
+      "last_update_days": 15,
       "last_update_months": 0.5
     },
     {
@@ -5026,8 +5026,8 @@
       "github_stars": 116,
       "open_issues_count": 8,
       "repository_updated_at": "2026-11-13T01:03:31Z",
-      "last_update_days": 19,
-      "last_update_months": 0.6
+      "last_update_days": 20,
+      "last_update_months": 0.7
     },
     {
       "name": "PS5-Cleanup",
@@ -5045,8 +5045,8 @@
       "github_stars": 157,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-30T08:36:48Z",
-      "last_update_days": 4,
-      "last_update_months": 0.1
+      "last_update_days": 5,
+      "last_update_months": 0.2
     },
     {
       "name": "BlackwireSMB",
@@ -5064,8 +5064,8 @@
       "github_stars": 25,
       "open_issues_count": 3,
       "repository_updated_at": "2026-10-29T01:03:48Z",
-      "last_update_days": 35,
-      "last_update_months": 1.1
+      "last_update_days": 36,
+      "last_update_months": 1.2
     },
     {
       "name": "PS5_Audiobook_Reader",
@@ -5182,8 +5182,8 @@
       "github_stars": 227,
       "open_issues_count": 9,
       "repository_updated_at": "2026-11-12T20:06:08Z",
-      "last_update_days": 22,
-      "last_update_months": 0.7
+      "last_update_days": 23,
+      "last_update_months": 0.8
     },
     {
       "name": "PlayShell",
@@ -5201,7 +5201,7 @@
       "github_stars": 5,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-31T20:51:31Z",
-      "last_update_days": 32,
+      "last_update_days": 33,
       "last_update_months": 1.1
     },
     {
@@ -5220,8 +5220,8 @@
       "github_stars": 21,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-26T02:40:03Z",
-      "last_update_days": 59,
-      "last_update_months": 1.9
+      "last_update_days": 60,
+      "last_update_months": 2.0
     },
     {
       "name": "VLC",
@@ -5239,8 +5239,8 @@
       "github_stars": 78,
       "open_issues_count": 6,
       "repository_updated_at": "2026-11-10T17:01:41Z",
-      "last_update_days": 22,
-      "last_update_months": 0.7
+      "last_update_days": 23,
+      "last_update_months": 0.8
     },
     {
       "name": "XPSemu",
@@ -5258,8 +5258,8 @@
       "github_stars": 221,
       "open_issues_count": 7,
       "repository_updated_at": "2026-11-16T17:56:44Z",
-      "last_update_days": 53,
-      "last_update_months": 1.7
+      "last_update_days": 54,
+      "last_update_months": 1.8
     },
     {
       "name": "Arcade-PS5",
@@ -5354,7 +5354,7 @@
       "github_stars": 7,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-01T10:01:32Z",
-      "last_update_days": 32,
+      "last_update_days": 33,
       "last_update_months": 1.1
     },
     {
@@ -5373,8 +5373,8 @@
       "github_stars": 32,
       "open_issues_count": 10,
       "repository_updated_at": "2026-12-02T21:05:48Z",
-      "last_update_days": 44,
-      "last_update_months": 1.4
+      "last_update_days": 45,
+      "last_update_months": 1.5
     },
     {
       "name": "v0.6.0-alpha.2: smoother start after updates",
@@ -5436,7 +5436,7 @@
       "github_stars": 14,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-02T22:20:52Z",
-      "last_update_days": 30,
+      "last_update_days": 31,
       "last_update_months": 1.0
     },
     {
@@ -5452,10 +5452,10 @@
       "version": "v0.16",
       "last_update": "2026-12-02",
       "checksum": "2f7f6e516ecf58ee2ffdd3af58f7f08eca247db1a78ae843df7bc26fee7e46eb",
-      "github_stars": 36,
+      "github_stars": 37,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T15:52:46Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -5474,8 +5474,8 @@
       "github_stars": 38,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-01T20:48:04Z",
-      "last_update_days": 31,
-      "last_update_months": 1.0
+      "last_update_days": 32,
+      "last_update_months": 1.1
     },
     {
       "name": "ControllerHub",
@@ -5537,8 +5537,8 @@
       "github_stars": 182,
       "open_issues_count": 23,
       "repository_updated_at": "2026-11-10T09:40:58Z",
-      "last_update_days": 22,
-      "last_update_months": 0.7
+      "last_update_days": 23,
+      "last_update_months": 0.8
     },
     {
       "name": "NSP-Box",
@@ -5622,7 +5622,7 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-02T13:55:49Z",
-      "last_update_days": 30,
+      "last_update_days": 31,
       "last_update_months": 1.0
     },
     {
@@ -5641,7 +5641,7 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-28T04:04:44Z",
-      "last_update_days": 29,
+      "last_update_days": 30,
       "last_update_months": 1.0
     },
     {
@@ -5660,7 +5660,7 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-31T23:02:59Z",
-      "last_update_days": 32,
+      "last_update_days": 33,
       "last_update_months": 1.1
     },
     {
@@ -5679,7 +5679,7 @@
       "github_stars": 43,
       "open_issues_count": 2,
       "repository_updated_at": "2026-11-17T14:57:37Z",
-      "last_update_days": 15,
+      "last_update_days": 16,
       "last_update_months": 0.5
     },
     {
@@ -5753,8 +5753,8 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-04T10:39:44Z",
-      "last_update_days": 28,
-      "last_update_months": 0.9
+      "last_update_days": 29,
+      "last_update_months": 1.0
     },
     {
       "name": "GWEN ▶ RePLAY™ PS5 v0.9.2 - 1010B3rika",
@@ -6608,8 +6608,8 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-10T19:25:22Z",
-      "last_update_days": 22,
-      "last_update_months": 0.7
+      "last_update_days": 23,
+      "last_update_months": 0.8
     },
     {
       "name": "Codex-PS5",
@@ -6627,8 +6627,8 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-01T21:09:53Z",
-      "last_update_days": 31,
-      "last_update_months": 1.0
+      "last_update_days": 32,
+      "last_update_months": 1.1
     },
     {
       "name": "Machete-PS5SD-IMG-and-VID",
@@ -6723,7 +6723,7 @@
       "github_stars": 890,
       "open_issues_count": 28,
       "repository_updated_at": "2026-12-02T17:45:11Z",
-      "last_update_days": 61,
+      "last_update_days": 62,
       "last_update_months": 2.0
     },
     {
@@ -6775,7 +6775,7 @@
       "github_stars": 18,
       "open_issues_count": 0,
       "repository_updated_at": "2023-02-28T12:09:24Z",
-      "last_update_days": 1373,
+      "last_update_days": 1374,
       "last_update_months": 45.1
     },
     {
@@ -6794,7 +6794,7 @@
       "github_stars": 56,
       "open_issues_count": 2,
       "repository_updated_at": "2026-10-15T19:14:26Z",
-      "last_update_days": 48,
+      "last_update_days": 49,
       "last_update_months": 1.6
     },
     {
@@ -6814,7 +6814,7 @@
       "github_stars": 173,
       "open_issues_count": 30,
       "repository_updated_at": "2026-11-30T09:30:00Z",
-      "last_update_days": 23,
+      "last_update_days": 24,
       "last_update_months": 0.8
     },
     {
@@ -6833,8 +6833,8 @@
       "github_stars": 1370,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-19T17:16:37Z",
-      "last_update_days": 35,
-      "last_update_months": 1.1
+      "last_update_days": 36,
+      "last_update_months": 1.2
     },
     {
       "name": "Recomp Store",
@@ -6852,7 +6852,7 @@
       "github_stars": 426,
       "open_issues_count": 23,
       "repository_updated_at": "2026-11-30T16:21:39Z",
-      "last_update_days": 2,
+      "last_update_days": 3,
       "last_update_months": 0.1
     },
     {
@@ -6876,7 +6876,7 @@
       "github_stars": 902,
       "open_issues_count": 17,
       "repository_updated_at": "2026-12-02T20:56:58Z",
-      "last_update_days": 24,
+      "last_update_days": 25,
       "last_update_months": 0.8
     },
     {
@@ -6903,7 +6903,7 @@
       "github_stars": 1446,
       "open_issues_count": 22,
       "repository_updated_at": "2026-11-30T18:58:51Z",
-      "last_update_days": 46,
+      "last_update_days": 47,
       "last_update_months": 1.5
     },
     {
@@ -6923,8 +6923,8 @@
       "version": "1.4.9",
       "last_update": "2026-10-04",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "last_update_days": 59,
-      "last_update_months": 1.9
+      "last_update_days": 60,
+      "last_update_months": 2.0
     },
     {
       "name": "evoX-CoreOS Start Page",
@@ -6938,7 +6938,7 @@
       "github_stars": 7,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-07T12:55:42Z",
-      "last_update_days": 49,
+      "last_update_days": 50,
       "last_update_months": 1.6
     },
     {
@@ -6968,8 +6968,8 @@
       "github_stars": 84,
       "open_issues_count": 1,
       "repository_updated_at": "2026-10-04T16:54:03Z",
-      "last_update_days": 59,
-      "last_update_months": 1.9
+      "last_update_days": 60,
+      "last_update_months": 2.0
     },
     {
       "name": "PS5 Account Tools",
@@ -6987,8 +6987,8 @@
       "github_stars": 147,
       "open_issues_count": 1,
       "repository_updated_at": "2026-09-19T15:29:14Z",
-      "last_update_days": 74,
-      "last_update_months": 2.4
+      "last_update_days": 75,
+      "last_update_months": 2.5
     },
     {
       "name": "ProsperoTube",
@@ -7025,8 +7025,8 @@
       "github_stars": 18,
       "open_issues_count": 0,
       "repository_updated_at": "2025-12-10T14:29:09Z",
-      "last_update_days": 357,
-      "last_update_months": 11.7
+      "last_update_days": 358,
+      "last_update_months": 11.8
     },
     {
       "name": "Y2JB Update Blocker",
@@ -7044,7 +7044,7 @@
       "github_stars": 83,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-18T15:39:55Z",
-      "last_update_days": 45,
+      "last_update_days": 46,
       "last_update_months": 1.5
     },
     {
@@ -7066,7 +7066,7 @@
       "github_stars": 54,
       "open_issues_count": 5,
       "repository_updated_at": "2026-11-26T23:11:44Z",
-      "last_update_days": 46,
+      "last_update_days": 47,
       "last_update_months": 1.5
     },
     {
@@ -7085,7 +7085,7 @@
       "github_stars": 34,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-21T16:43:23Z",
-      "last_update_days": 42,
+      "last_update_days": 43,
       "last_update_months": 1.4
     },
     {
@@ -7104,7 +7104,7 @@
       "github_stars": 26,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-27T23:31:52Z",
-      "last_update_days": 36,
+      "last_update_days": 37,
       "last_update_months": 1.2
     },
     {
@@ -7120,7 +7120,7 @@
       "github_stars": 21,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-01T12:40:29Z",
-      "last_update_days": 14,
+      "last_update_days": 15,
       "last_update_months": 0.5
     },
     {
@@ -7136,8 +7136,8 @@
       "github_stars": 66,
       "open_issues_count": 1,
       "repository_updated_at": "2026-10-01T23:54:45Z",
-      "last_update_days": 62,
-      "last_update_months": 2.0
+      "last_update_days": 63,
+      "last_update_months": 2.1
     },
     {
       "name": "ESP32 Keyboard for WK Autoloader Store (X-F1REBALL-X)",
@@ -7152,7 +7152,7 @@
       "github_stars": 3,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-23T17:38:55Z",
-      "last_update_days": 40,
+      "last_update_days": 41,
       "last_update_months": 1.3
     },
     {
@@ -7165,8 +7165,8 @@
       "version": "ps5-v0.1.0-beta.1",
       "last_update": "2026-11-10",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "last_update_days": 22,
-      "last_update_months": 0.7
+      "last_update_days": 23,
+      "last_update_months": 0.8
     },
     {
       "name": "Kraken Mount",
@@ -7184,7 +7184,7 @@
       "github_stars": 688,
       "open_issues_count": 1,
       "repository_updated_at": "2026-12-02T14:54:58Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -7203,7 +7203,7 @@
       "github_stars": 58,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-25T20:41:21Z",
-      "last_update_days": 15,
+      "last_update_days": 16,
       "last_update_months": 0.5
     },
     {
@@ -7222,8 +7222,8 @@
       "github_stars": 204,
       "open_issues_count": 18,
       "repository_updated_at": "2026-11-16T03:18:38Z",
-      "last_update_days": 16,
-      "last_update_months": 0.5
+      "last_update_days": 17,
+      "last_update_months": 0.6
     },
     {
       "name": "fuse-ppkg",
@@ -7238,7 +7238,7 @@
       "github_stars": 7,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-29T07:52:44Z",
-      "last_update_days": 17,
+      "last_update_days": 18,
       "last_update_months": 0.6
     },
     {
@@ -7257,7 +7257,7 @@
       "github_stars": 53,
       "open_issues_count": 3,
       "repository_updated_at": "2026-11-18T20:21:18Z",
-      "last_update_days": 14,
+      "last_update_days": 15,
       "last_update_months": 0.5
     },
     {
@@ -7282,7 +7282,7 @@
       "github_stars": 170,
       "open_issues_count": 24,
       "repository_updated_at": "2026-09-17T09:05:47Z",
-      "last_update_days": 100,
+      "last_update_days": 101,
       "last_update_months": 3.3
     },
     {
@@ -7298,8 +7298,8 @@
       "github_stars": 1030,
       "open_issues_count": 107,
       "repository_updated_at": "2026-11-26T13:21:16Z",
-      "last_update_days": 13,
-      "last_update_months": 0.4
+      "last_update_days": 14,
+      "last_update_months": 0.5
     },
     {
       "name": "WiiCompiled-Switch2",
@@ -7314,7 +7314,7 @@
       "github_stars": 14,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-26T05:00:16Z",
-      "last_update_days": 14,
+      "last_update_days": 15,
       "last_update_months": 0.5
     },
     {
@@ -7330,8 +7330,8 @@
       "github_stars": 9,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-23T10:58:55Z",
-      "last_update_days": 16,
-      "last_update_months": 0.5
+      "last_update_days": 17,
+      "last_update_months": 0.6
     },
     {
       "name": "NxNow",
@@ -7349,7 +7349,7 @@
       "github_stars": 14,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-17T00:58:42Z",
-      "last_update_days": 15,
+      "last_update_days": 16,
       "last_update_months": 0.5
     },
     {
@@ -7368,7 +7368,7 @@
       "github_stars": 60,
       "open_issues_count": 4,
       "repository_updated_at": "2026-10-29T20:50:29Z",
-      "last_update_days": 34,
+      "last_update_days": 35,
       "last_update_months": 1.1
     },
     {
@@ -7387,7 +7387,7 @@
       "github_stars": 30,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T00:43:58Z",
-      "last_update_days": 11,
+      "last_update_days": 12,
       "last_update_months": 0.4
     },
     {
@@ -7406,7 +7406,7 @@
       "github_stars": 85,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-18T20:38:17Z",
-      "last_update_days": 14,
+      "last_update_days": 15,
       "last_update_months": 0.5
     },
     {
@@ -7425,8 +7425,8 @@
       "github_stars": 22,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-19T19:12:33Z",
-      "last_update_days": 13,
-      "last_update_months": 0.4
+      "last_update_days": 14,
+      "last_update_months": 0.5
     },
     {
       "name": "Luac0re",
@@ -7444,8 +7444,8 @@
       "github_stars": 335,
       "open_issues_count": 0,
       "repository_updated_at": "2026-09-19T10:20:40Z",
-      "last_update_days": 190,
-      "last_update_months": 6.2
+      "last_update_days": 191,
+      "last_update_months": 6.3
     },
     {
       "name": "NoUpdate",
@@ -7463,8 +7463,8 @@
       "github_stars": 131,
       "open_issues_count": 4,
       "repository_updated_at": "2026-11-22T01:21:31Z",
-      "last_update_days": 10,
-      "last_update_months": 0.3
+      "last_update_days": 11,
+      "last_update_months": 0.4
     },
     {
       "name": "Longshot Plus",
@@ -7479,8 +7479,8 @@
       "github_stars": 109,
       "open_issues_count": 7,
       "repository_updated_at": "2026-12-02T04:56:51Z",
-      "last_update_days": 10,
-      "last_update_months": 0.3
+      "last_update_days": 11,
+      "last_update_months": 0.4
     },
     {
       "name": "PSWloader",
@@ -7495,10 +7495,10 @@
       "payload_url": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.2-beta_r7/PSWloader.elf",
       "checksum": "9ecf25e5342976f7348efc7a5892a7ea6bf267ede302e15a259faff5b993eb17",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 241,
+      "github_stars": 240,
       "open_issues_count": 10,
       "repository_updated_at": "2026-12-02T18:38:51Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -7514,8 +7514,8 @@
       "github_stars": 204,
       "open_issues_count": 26,
       "repository_updated_at": "2026-11-28T19:20:45Z",
-      "last_update_days": 7,
-      "last_update_months": 0.2
+      "last_update_days": 8,
+      "last_update_months": 0.3
     },
     {
       "name": "NX2 BreRun",
@@ -7533,7 +7533,7 @@
       "github_stars": 68,
       "open_issues_count": 4,
       "repository_updated_at": "2026-12-02T21:12:24Z",
-      "last_update_days": 2,
+      "last_update_days": 3,
       "last_update_months": 0.1
     },
     {
@@ -7552,7 +7552,7 @@
       "github_stars": 171,
       "open_issues_count": 5,
       "repository_updated_at": "2026-12-02T18:46:12Z",
-      "last_update_days": 2,
+      "last_update_days": 3,
       "last_update_months": 0.1
     },
     {
@@ -7571,8 +7571,8 @@
       "github_stars": 476,
       "open_issues_count": 20,
       "repository_updated_at": "2026-12-01T16:58:39Z",
-      "last_update_days": 4,
-      "last_update_months": 0.1
+      "last_update_days": 5,
+      "last_update_months": 0.2
     },
     {
       "name": "hbmenu-grid",
@@ -7590,7 +7590,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-01T05:55:47Z",
-      "last_update_days": 2,
+      "last_update_days": 3,
       "last_update_months": 0.1
     },
     {
@@ -7609,7 +7609,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T09:30:48Z",
-      "last_update_days": 2,
+      "last_update_days": 3,
       "last_update_months": 0.1
     },
     {
@@ -7628,7 +7628,7 @@
       "github_stars": 10,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T18:46:27Z",
-      "last_update_days": 6,
+      "last_update_days": 7,
       "last_update_months": 0.2
     },
     {
@@ -7647,7 +7647,7 @@
       "github_stars": 12,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T18:46:31Z",
-      "last_update_days": 5,
+      "last_update_days": 6,
       "last_update_months": 0.2
     },
     {
@@ -7666,7 +7666,7 @@
       "github_stars": 5,
       "open_issues_count": 1,
       "repository_updated_at": "2026-12-02T19:55:05Z",
-      "last_update_days": 5,
+      "last_update_days": 6,
       "last_update_months": 0.2
     },
     {
@@ -7685,8 +7685,8 @@
       "github_stars": 3,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T18:46:34Z",
-      "last_update_days": 7,
-      "last_update_months": 0.2
+      "last_update_days": 8,
+      "last_update_months": 0.3
     },
     {
       "name": "KaiCards",
@@ -7704,7 +7704,7 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T19:55:08Z",
-      "last_update_days": 3,
+      "last_update_days": 4,
       "last_update_months": 0.1
     },
     {
@@ -7723,7 +7723,7 @@
       "github_stars": 9,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-26T10:12:13Z",
-      "last_update_days": 6,
+      "last_update_days": 7,
       "last_update_months": 0.2
     },
     {
@@ -7742,7 +7742,7 @@
       "github_stars": 5,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-24T09:00:13Z",
-      "last_update_days": 8,
+      "last_update_days": 9,
       "last_update_months": 0.3
     },
     {
@@ -7761,7 +7761,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-27T22:21:17Z",
-      "last_update_days": 5,
+      "last_update_days": 6,
       "last_update_months": 0.2
     },
     {
@@ -7780,7 +7780,7 @@
       "github_stars": 3,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-25T01:49:36Z",
-      "last_update_days": 8,
+      "last_update_days": 9,
       "last_update_months": 0.3
     },
     {
@@ -7799,7 +7799,7 @@
       "github_stars": 52,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-01T19:32:25Z",
-      "last_update_days": 8,
+      "last_update_days": 9,
       "last_update_months": 0.3
     },
     {
@@ -7815,7 +7815,7 @@
       "github_stars": 10,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-24T23:54:43Z",
-      "last_update_days": 8,
+      "last_update_days": 9,
       "last_update_months": 0.3
     },
     {
@@ -7834,8 +7834,8 @@
       "github_stars": 10,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-28T17:12:55Z",
-      "last_update_days": 10,
-      "last_update_months": 0.3
+      "last_update_days": 11,
+      "last_update_months": 0.4
     },
     {
       "name": "SeedSwap",
@@ -7853,8 +7853,8 @@
       "github_stars": 94,
       "open_issues_count": 12,
       "repository_updated_at": "2026-12-02T19:54:47Z",
-      "last_update_days": 7,
-      "last_update_months": 0.2
+      "last_update_days": 8,
+      "last_update_months": 0.3
     },
     {
       "name": "switch2-gamevault",
@@ -7872,8 +7872,8 @@
       "github_stars": 65,
       "open_issues_count": 3,
       "repository_updated_at": "2026-11-19T03:17:59Z",
-      "last_update_days": 13,
-      "last_update_months": 0.4
+      "last_update_days": 14,
+      "last_update_months": 0.5
     },
     {
       "name": "TorBox for PS5",
@@ -7891,7 +7891,7 @@
       "github_stars": 26,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-27T23:16:54Z",
-      "last_update_days": 5,
+      "last_update_days": 6,
       "last_update_months": 0.2
     },
     {
@@ -7907,10 +7907,10 @@
       "payload_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
       "checksum": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 695,
+      "github_stars": 694,
       "open_issues_count": 6,
       "repository_updated_at": "2026-12-02T22:23:26Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -7929,7 +7929,7 @@
       "github_stars": 1109,
       "open_issues_count": 96,
       "repository_updated_at": "2026-12-02T04:20:19Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -7948,7 +7948,7 @@
       "github_stars": 475,
       "open_issues_count": 9,
       "repository_updated_at": "2026-10-11T03:33:58Z",
-      "last_update_days": 52,
+      "last_update_days": 53,
       "last_update_months": 1.7
     },
     {
@@ -7964,10 +7964,10 @@
       "payload_url": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch/releases/download/v1.00/GTA-VI-PS5-Arabic-Patch-v1.0.0-.elf",
       "checksum": "50df3daebedb8455d03f5e00b344e9c3c3563c361d8314a550af7e1e2b091cf4",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 266,
+      "github_stars": 267,
       "open_issues_count": 9,
       "repository_updated_at": "2026-11-30T18:48:06Z",
-      "last_update_days": 2,
+      "last_update_days": 3,
       "last_update_months": 0.1
     },
     {
@@ -7983,10 +7983,10 @@
       "payload_url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.1/lpz_framegen.elf",
       "checksum": "7d9d2e454d90d6eb76488b67c1369942edaff8e829d6737ef3fbf8db7bb74ae5",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 467,
+      "github_stars": 468,
       "open_issues_count": 26,
       "repository_updated_at": "2026-12-02T12:29:22Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8005,7 +8005,7 @@
       "github_stars": 5,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T22:11:30Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8024,8 +8024,21 @@
       "github_stars": 429,
       "open_issues_count": 84,
       "repository_updated_at": "2026-12-02T23:06:20Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
+    },
+    {
+      "name": "PlaySync",
+      "description": "Free, open-source macOS menu bar app for Discord Rich Presence on jailbroken PS5 consoles.",
+      "repository_url": "https://github.com/Manantra/PlaySync",
+      "category": "PS5 Auto-discovered",
+      "author": "Manantra",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-02",
+      "icon_key": "77cdd76597e42df56d036492aae29ca6f53f0991bfd310119dc67ac2421af75b",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-03T00:00:03Z"
     },
     {
       "name": "ps5-custom-payloads",
@@ -8058,7 +8071,7 @@
       "github_stars": 7,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T23:11:08Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8079,7 +8092,7 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T23:05:29Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8093,20 +8106,28 @@
       "icon_key": "5b5ba9a6645661c3857972b5aa9952462c076316a503a43308d4b083331969a0",
       "github_stars": 0,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T23:23:00Z"
+      "repository_updated_at": "2026-12-03T00:00:13Z"
     },
     {
-      "name": "PlaySync",
-      "description": "Free, open-source macOS menu bar app for Discord Rich Presence on jailbroken PS5 consoles.",
-      "repository_url": "https://github.com/Manantra/PlaySync",
+      "name": "TITAN",
+      "description": "⏸️ Поддержка и развитие приостановлены. Автор больше не занимается TITAN. 🛡️ TITAN для PS5 13.60 | Менеджер игр с веб-интерфейсом, PKG, PlayGo и бэкпортами. By SirenaGoloviy.",
+      "repository_url": "https://github.com/grimmtroll2285-dot/TITAN",
       "category": "PS5 Auto-discovered",
-      "author": "Manantra",
+      "author": "grimmtroll2285-dot",
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-12-02",
-      "icon_key": "77cdd76597e42df56d036492aae29ca6f53f0991bfd310119dc67ac2421af75b",
-      "github_stars": 0,
+      "icon_key": "f6d4e18cf1ebb28a541af749de92ef5a2bfe6003005d2d3c1c4d0ee0baba47dd",
+      "payload_available": true,
+      "payload_filename": "TITAN-SirenaGoloviy-fix12.elf",
+      "payload_url": "https://github.com/grimmtroll2285-dot/TITAN/releases/download/fix12/TITAN-SirenaGoloviy-fix12.elf",
+      "version": "fix12",
+      "last_update": "2026-11-24",
+      "checksum": "b50ea538d9117730c8f06ca40cac258693db85df2a5d0161599447d8f5d4ba78",
+      "github_stars": 6,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T23:30:38Z"
+      "repository_updated_at": "2026-12-02T22:27:39Z",
+      "last_update_days": 9,
+      "last_update_months": 0.3
     },
     {
       "name": "the-payload-lab",
@@ -8136,10 +8157,10 @@
       "version": "v0.2.0",
       "last_update": "2026-12-02",
       "checksum": "617d79e13c9dd33518e820aa03f802b53d2f3de7ff3425422856c9f24dc0a165",
-      "github_stars": 0,
+      "github_stars": 1,
       "open_issues_count": 1,
       "repository_updated_at": "2026-12-02T22:18:03Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8212,7 +8233,7 @@
       "github_stars": 14,
       "open_issues_count": 1,
       "repository_updated_at": "2026-12-02T21:47:13Z",
-      "last_update_days": 27,
+      "last_update_days": 28,
       "last_update_months": 0.9
     },
     {
@@ -8272,7 +8293,7 @@
       "github_stars": 3,
       "open_issues_count": 1,
       "repository_updated_at": "2026-12-02T21:02:39Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8287,66 +8308,6 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T20:57:24Z"
-    },
-    {
-      "name": "ps5-tailscale",
-      "description": "Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonlight/Sunshine (unofficial)",
-      "repository_url": "https://github.com/holdmysocks/ps5-tailscale",
-      "category": "PS5 Auto-discovered",
-      "author": "holdmysocks",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "fe7e474a0e54577f9ab9ef1a9e0af3b42ac204b5556cf2b144b2d915b3a337db",
-      "payload_available": true,
-      "payload_filename": "tailscale-0.7.6.elf",
-      "payload_url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
-      "version": "v0.7.6",
-      "last_update": "2026-12-02",
-      "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
-      "github_stars": 86,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T20:53:23Z",
-      "last_update_days": 0,
-      "last_update_months": 0.0
-    },
-    {
-      "name": "ps5-theme — Longdated-genusplumbago6035",
-      "description": "Customize jailbroken PS5 home screens with switchable, read-only in-memory themes for icons, sounds, fonts, and music via etaHEN from console, phone, or PC.",
-      "repository_url": "https://github.com/Longdated-genusplumbago6035/ps5-theme",
-      "category": "PS5 Auto-discovered",
-      "author": "Longdated-genusplumbago6035",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "b7bd695ad01c370cd56e48b14cc9f15791a46521213a42d3d8fd044aabeffd7c",
-      "github_stars": 1,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T20:48:54Z"
-    },
-    {
-      "name": "payload-repo — barquillo",
-      "description": "repository for payload manager ps5 ",
-      "repository_url": "https://github.com/barquillo/payload-repo",
-      "category": "PS5 Auto-discovered",
-      "author": "barquillo",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "a3cc9490b27ee5171938c04e5dad7d2715a9edb9139f59bae3d9557276372fe4",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T20:05:36Z"
-    },
-    {
-      "name": "PLDMGR_JSON",
-      "description": "Custom Payload Repositories for PS5 Payload Manager",
-      "repository_url": "https://github.com/RDX-Sci01/PLDMGR_JSON",
-      "category": "PS5 Auto-discovered",
-      "author": "RDX-Sci01",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "8473c38fa8360c5030385ff26adb95999fa59fd16bf3a889aab6370e9ba84db1",
-      "github_stars": 9,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T23:00:58Z"
     },
     {
       "name": "Prospero-Menu — IVI4ZLI31",
@@ -8479,6 +8440,40 @@
       "repository_updated_at": "2026-12-02T20:57:04Z"
     },
     {
+      "name": "ps5-tailscale",
+      "description": "Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonlight/Sunshine (unofficial)",
+      "repository_url": "https://github.com/holdmysocks/ps5-tailscale",
+      "category": "PS5 Auto-discovered",
+      "author": "holdmysocks",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-02",
+      "icon_key": "fe7e474a0e54577f9ab9ef1a9e0af3b42ac204b5556cf2b144b2d915b3a337db",
+      "payload_available": true,
+      "payload_filename": "tailscale-0.7.6.elf",
+      "payload_url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
+      "version": "v0.7.6",
+      "last_update": "2026-12-02",
+      "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
+      "github_stars": 86,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-02T20:53:23Z",
+      "last_update_days": 1,
+      "last_update_months": 0.0
+    },
+    {
+      "name": "ps5-theme — Longdated-genusplumbago6035",
+      "description": "Customize jailbroken PS5 home screens with switchable, read-only in-memory themes for icons, sounds, fonts, and music via etaHEN from console, phone, or PC.",
+      "repository_url": "https://github.com/Longdated-genusplumbago6035/ps5-theme",
+      "category": "PS5 Auto-discovered",
+      "author": "Longdated-genusplumbago6035",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-02",
+      "icon_key": "b7bd695ad01c370cd56e48b14cc9f15791a46521213a42d3d8fd044aabeffd7c",
+      "github_stars": 1,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-02T20:48:54Z"
+    },
+    {
       "name": "DeepStore-Native",
       "description": "Experimental PS5 homebrew catalogue built with C, C++ and SDL2. 4K controller-first interface, Windows preview and a PS5 build guide. Hardware testers and contributors welcome.",
       "repository_url": "https://github.com/DeepStore-PS5/DeepStore-Native",
@@ -8522,7 +8517,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T18:33:36Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8556,7 +8551,7 @@
       "github_stars": 158,
       "open_issues_count": 7,
       "repository_updated_at": "2026-12-02T17:58:08Z",
-      "last_update_days": 8,
+      "last_update_days": 9,
       "last_update_months": 0.3
     },
     {
@@ -8571,19 +8566,6 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T17:53:27Z"
-    },
-    {
-      "name": "my-ps5-payloads — tanushshukla",
-      "description": "Automatically discovered PS5-related GitHub repository.",
-      "repository_url": "https://github.com/tanushshukla/my-ps5-payloads",
-      "category": "PS5 Auto-discovered",
-      "author": "tanushshukla",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "76b2ebe0335f58b4ea30809f5a0417749f4ac5065eb9f2956489b4b003c9fe82",
-      "github_stars": 1,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T17:37:24Z"
     },
     {
       "name": "zstd-catalog",
@@ -8629,7 +8611,7 @@
       "github_stars": 4,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T19:45:30Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8650,7 +8632,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T18:20:22Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8665,6 +8647,19 @@
       "github_stars": 30,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T17:58:47Z"
+    },
+    {
+      "name": "my-ps5-payloads — tanushshukla",
+      "description": "Automatically discovered PS5-related GitHub repository.",
+      "repository_url": "https://github.com/tanushshukla/my-ps5-payloads",
+      "category": "PS5 Auto-discovered",
+      "author": "tanushshukla",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-02",
+      "icon_key": "76b2ebe0335f58b4ea30809f5a0417749f4ac5065eb9f2956489b4b003c9fe82",
+      "github_stars": 1,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-02T17:37:24Z"
     },
     {
       "name": "p5-manager",
@@ -8719,7 +8714,7 @@
       "repository_updated_at": "2026-12-02T14:17:01Z"
     },
     {
-      "name": "ps5-payload-repo — enyutech",
+      "name": "ps5-payload-repo",
       "description": "Automated custom repository and binary mirror for PS5 Payload Manager (pldmgr)",
       "repository_url": "https://github.com/enyutech/ps5-payload-repo",
       "category": "PS5 Auto-discovered",
@@ -8736,7 +8731,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T10:57:41Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8757,8 +8752,8 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T10:39:24Z",
-      "last_update_days": 28,
-      "last_update_months": 0.9
+      "last_update_days": 29,
+      "last_update_months": 1.0
     },
     {
       "name": "PS5-MultiBoot — TheRealRexo/PS5-MultiBoot",
@@ -8804,7 +8799,7 @@
       "github_stars": 4,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T08:06:45Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8838,7 +8833,7 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T04:57:49Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8859,7 +8854,7 @@
       "github_stars": 19,
       "open_issues_count": 1,
       "repository_updated_at": "2026-12-02T02:53:22Z",
-      "last_update_days": 6,
+      "last_update_days": 7,
       "last_update_months": 0.2
     },
     {
@@ -8885,7 +8880,7 @@
       "discovered_at": "2026-12-02",
       "icon_key": "ce7eafcc5787c7c4ceefef69021e4acba767ade30adde353463f8ec0bad5ca02",
       "github_stars": 345,
-      "open_issues_count": 46,
+      "open_issues_count": 44,
       "repository_updated_at": "2026-12-02T21:50:12Z"
     },
     {
@@ -8906,7 +8901,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T19:24:55Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -8962,6 +8957,32 @@
       "repository_updated_at": "2026-12-02T15:07:04Z"
     },
     {
+      "name": "GTAVI-PS5-Compatibility",
+      "description": "A compatibility research project investigating PlayStation 5 game execution and potential support for Grand Theft Auto VI on PC platforms.",
+      "repository_url": "https://github.com/settlementwaybreak/GTAVI-PS5-Compatibility",
+      "category": "PS5 Auto-discovered",
+      "author": "settlementwaybreak",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-02",
+      "icon_key": "b603f6f44296b68397e7c9e1deb800300fcad3958602d9466305f5adfdd83945",
+      "github_stars": 3,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-02T23:41:44Z"
+    },
+    {
+      "name": "PS5-60FPS-Patch-For-GTAVI",
+      "description": "A patch that unlocks a smooth 60FPS performance mode in GTA VI on PlayStation 5 consoles.",
+      "repository_url": "https://github.com/surgeprinceleap22/PS5-60FPS-Patch-For-GTAVI",
+      "category": "PS5 Auto-discovered",
+      "author": "surgeprinceleap22",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-02",
+      "icon_key": "9eb248f94dc9dd594166d4f6e58dc1cc2e2041a00d2b43677b0cce99af5250bf",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-02T23:35:22Z"
+    },
+    {
       "name": "PS5-GTAVI-Emulation",
       "description": "An experimental PlayStation 5 emulation project focused on exploring the possibility of running Grand Theft Auto VI on Windows-based PCs.",
       "repository_url": "https://github.com/Planetaalternator/PS5-GTAVI-Emulation",
@@ -8988,32 +9009,6 @@
       "repository_updated_at": "2026-12-02T22:25:10Z"
     },
     {
-      "name": "PS5-60FPS-Patch-For-GTAVI",
-      "description": "A patch that unlocks a smooth 60FPS performance mode in GTA VI on PlayStation 5 consoles.",
-      "repository_url": "https://github.com/surgeprinceleap22/PS5-60FPS-Patch-For-GTAVI",
-      "category": "PS5 Auto-discovered",
-      "author": "surgeprinceleap22",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "9eb248f94dc9dd594166d4f6e58dc1cc2e2041a00d2b43677b0cce99af5250bf",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T21:37:28Z"
-    },
-    {
-      "name": "GTAVI-PS5-Compatibility",
-      "description": "A compatibility research project investigating PlayStation 5 game execution and potential support for Grand Theft Auto VI on PC platforms.",
-      "repository_url": "https://github.com/settlementwaybreak/GTAVI-PS5-Compatibility",
-      "category": "PS5 Auto-discovered",
-      "author": "settlementwaybreak",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "b603f6f44296b68397e7c9e1deb800300fcad3958602d9466305f5adfdd83945",
-      "github_stars": 3,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T21:18:47Z"
-    },
-    {
       "name": "PS5-linux-codes",
       "description": "Automatically discovered PS5-related GitHub repository.",
       "repository_url": "https://github.com/zhouwenhao20011128-design/PS5-linux-codes",
@@ -9035,22 +9030,9 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-12-02",
       "icon_key": "212af449392c2dee77170575aa3bedb6ada197bb94802024f7a933532bc32192",
-      "github_stars": 63629,
+      "github_stars": 63631,
       "open_issues_count": 2685,
       "repository_updated_at": "2026-12-02T21:05:13Z"
-    },
-    {
-      "name": "0mm3g4.github.io",
-      "description": "Download ready-to-install Overdrive builds for jailbroken PS5 game stores, with automatic self-updates from the latest releases.",
-      "repository_url": "https://github.com/0MM3G4/0mm3g4.github.io",
-      "category": "PS5 Auto-discovered",
-      "author": "0MM3G4",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "1975031f12eb1134da8ec5f4187e321e2d5112019b9824cc8f80a73c3d385ce2",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T20:59:38Z"
     },
     {
       "name": "BlueV_CN",
@@ -9070,7 +9052,7 @@
       "github_stars": 8,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T02:00:35Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -9091,7 +9073,7 @@
       "github_stars": 7,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T01:18:40Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -9151,7 +9133,7 @@
       "github_stars": 17,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-30T20:44:20Z",
-      "last_update_days": 2,
+      "last_update_days": 3,
       "last_update_months": 0.1
     },
     {
@@ -9185,7 +9167,7 @@
       "github_stars": 73,
       "open_issues_count": 3,
       "repository_updated_at": "2026-11-29T14:59:46Z",
-      "last_update_days": 3,
+      "last_update_days": 4,
       "last_update_months": 0.1
     },
     {
@@ -9206,8 +9188,8 @@
       "github_stars": 5,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-28T21:28:17Z",
-      "last_update_days": 41,
-      "last_update_months": 1.3
+      "last_update_days": 42,
+      "last_update_months": 1.4
     },
     {
       "name": "kytyps5-emu",
@@ -9240,7 +9222,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-02T20:41:56Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -9261,7 +9243,7 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-27T09:39:00Z",
-      "last_update_days": 5,
+      "last_update_days": 6,
       "last_update_months": 0.2
     },
     {
@@ -9282,7 +9264,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-26T11:45:21Z",
-      "last_update_days": 6,
+      "last_update_days": 7,
       "last_update_months": 0.2
     },
     {
@@ -9303,7 +9285,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-23T08:39:00Z",
-      "last_update_days": 9,
+      "last_update_days": 10,
       "last_update_months": 0.3
     },
     {
@@ -9350,7 +9332,7 @@
       "github_stars": 1,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-20T08:01:24Z",
-      "last_update_days": 12,
+      "last_update_days": 13,
       "last_update_months": 0.4
     },
     {
@@ -9371,8 +9353,8 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-13T22:46:49Z",
-      "last_update_days": 19,
-      "last_update_months": 0.6
+      "last_update_days": 20,
+      "last_update_months": 0.7
     },
     {
       "name": "ps5-hackintosh",
@@ -9405,7 +9387,7 @@
       "github_stars": 16,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-11T07:26:24Z",
-      "last_update_days": 21,
+      "last_update_days": 22,
       "last_update_months": 0.7
     },
     {
@@ -9426,7 +9408,7 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-10T17:47:42Z",
-      "last_update_days": 34,
+      "last_update_days": 35,
       "last_update_months": 1.1
     },
     {
@@ -9447,8 +9429,8 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-10T12:57:23Z",
-      "last_update_days": 22,
-      "last_update_months": 0.7
+      "last_update_days": 23,
+      "last_update_months": 0.8
     },
     {
       "name": "ps5-homebrew-tools",
@@ -9481,8 +9463,8 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-07T14:00:18Z",
-      "last_update_days": 25,
-      "last_update_months": 0.8
+      "last_update_days": 26,
+      "last_update_months": 0.9
     },
     {
       "name": "orangehud",
@@ -9502,7 +9484,7 @@
       "github_stars": 2,
       "open_issues_count": 2,
       "repository_updated_at": "2026-12-01T19:40:38Z",
-      "last_update_days": 26,
+      "last_update_days": 27,
       "last_update_months": 0.9
     },
     {
@@ -9523,8 +9505,8 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-04T21:34:30Z",
-      "last_update_days": 28,
-      "last_update_months": 0.9
+      "last_update_days": 29,
+      "last_update_months": 1.0
     },
     {
       "name": "awesome-ps5",
@@ -9557,8 +9539,8 @@
       "github_stars": 2,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-01T16:33:36Z",
-      "last_update_days": 31,
-      "last_update_months": 1.0
+      "last_update_days": 32,
+      "last_update_months": 1.1
     },
     {
       "name": "ps5-updater",
@@ -9604,8 +9586,8 @@
       "github_stars": 4,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-22T00:53:36Z",
-      "last_update_days": 44,
-      "last_update_months": 1.4
+      "last_update_days": 45,
+      "last_update_months": 1.5
     },
     {
       "name": "xpad-ps5",
@@ -9625,7 +9607,7 @@
       "github_stars": 6,
       "open_issues_count": 1,
       "repository_updated_at": "2026-10-20T18:47:21Z",
-      "last_update_days": 43,
+      "last_update_days": 44,
       "last_update_months": 1.4
     },
     {
@@ -9659,8 +9641,8 @@
       "github_stars": 41,
       "open_issues_count": 1,
       "repository_updated_at": "2026-10-13T19:02:07Z",
-      "last_update_days": 50,
-      "last_update_months": 1.6
+      "last_update_days": 51,
+      "last_update_months": 1.7
     },
     {
       "name": "PS5_DevLoop",
@@ -9693,7 +9675,7 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-08T07:42:03Z",
-      "last_update_days": 55,
+      "last_update_days": 56,
       "last_update_months": 1.8
     },
     {
@@ -9766,8 +9748,8 @@
       "github_stars": 13,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-01T18:39:08Z",
-      "last_update_days": 1,
-      "last_update_months": 0.0
+      "last_update_days": 2,
+      "last_update_months": 0.1
     },
     {
       "name": "anyps-conversor",
@@ -9800,8 +9782,8 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-01T13:38:05Z",
-      "last_update_days": 1,
-      "last_update_months": 0.0
+      "last_update_days": 2,
+      "last_update_months": 0.1
     },
     {
       "name": "nanoFIREWALL-Encore",
@@ -9843,27 +9825,6 @@
       "repository_updated_at": "2026-11-30T15:12:09Z"
     },
     {
-      "name": "TITAN",
-      "description": "⏸️ Поддержка и развитие приостановлены. Автор больше не занимается TITAN. 🛡️ TITAN для PS5 13.60 | Менеджер игр с веб-интерфейсом, PKG, PlayGo и бэкпортами. By SirenaGoloviy.",
-      "repository_url": "https://github.com/grimmtroll2285-dot/TITAN",
-      "category": "PS5 Auto-discovered",
-      "author": "grimmtroll2285-dot",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-02",
-      "icon_key": "f6d4e18cf1ebb28a541af749de92ef5a2bfe6003005d2d3c1c4d0ee0baba47dd",
-      "payload_available": true,
-      "payload_filename": "TITAN-SirenaGoloviy-fix12.elf",
-      "payload_url": "https://github.com/grimmtroll2285-dot/TITAN/releases/download/fix12/TITAN-SirenaGoloviy-fix12.elf",
-      "version": "fix12",
-      "last_update": "2026-11-24",
-      "checksum": "b50ea538d9117730c8f06ca40cac258693db85df2a5d0161599447d8f5d4ba78",
-      "github_stars": 6,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-02T22:27:39Z",
-      "last_update_days": 8,
-      "last_update_months": 0.3
-    },
-    {
       "name": "nanoDNS-Encore",
       "description": "Hardened nanoDNS alternative for PS5 firmware 13.60. 1719 mandatory DNS rules, Control D and AdGuard DNS failover, improved shutdown and power-on reliability. User-tested on 13.60.",
       "repository_url": "https://github.com/niakw/nanoDNS-Encore",
@@ -9881,8 +9842,8 @@
       "github_stars": 13,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-30T02:18:15Z",
-      "last_update_days": 4,
-      "last_update_months": 0.1
+      "last_update_days": 5,
+      "last_update_months": 0.2
     },
     {
       "name": "PSGopher",
@@ -10006,7 +9967,7 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-27T08:37:24Z",
-      "last_update_days": 5,
+      "last_update_days": 6,
       "last_update_months": 0.2
     },
     {
@@ -10027,7 +9988,7 @@
       "github_stars": 3,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-26T18:15:51Z",
-      "last_update_days": 6,
+      "last_update_days": 7,
       "last_update_months": 0.2
     },
     {
@@ -10139,7 +10100,7 @@
       "github_stars": 6,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-21T13:42:47Z",
-      "last_update_days": 11,
+      "last_update_days": 12,
       "last_update_months": 0.4
     },
     {
@@ -10173,8 +10134,8 @@
       "github_stars": 2,
       "open_issues_count": 1,
       "repository_updated_at": "2026-11-18T02:09:22Z",
-      "last_update_days": 28,
-      "last_update_months": 0.9
+      "last_update_days": 29,
+      "last_update_months": 1.0
     },
     {
       "name": "ps5-agentic-ui",
@@ -10441,8 +10402,8 @@
       "github_stars": 1,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-04T17:47:47Z",
-      "last_update_days": 28,
-      "last_update_months": 0.9
+      "last_update_days": 29,
+      "last_update_months": 1.0
     },
     {
       "name": "ps5-cn-home",
@@ -10462,7 +10423,7 @@
       "github_stars": 21,
       "open_issues_count": 1,
       "repository_updated_at": "2026-12-02T03:00:04Z",
-      "last_update_days": 0,
+      "last_update_days": 1,
       "last_update_months": 0.0
     },
     {
@@ -10522,8 +10483,8 @@
       "github_stars": 4,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-24T14:12:13Z",
-      "last_update_days": 19,
-      "last_update_months": 0.6
+      "last_update_days": 20,
+      "last_update_months": 0.7
     },
     {
       "name": "cyber-forge-ps5-ps4-exploit-host",
@@ -10582,7 +10543,7 @@
       "github_stars": 3,
       "open_issues_count": 0,
       "repository_updated_at": "2026-11-01T00:13:53Z",
-      "last_update_days": 32,
+      "last_update_days": 33,
       "last_update_months": 1.1
     },
     {
@@ -10668,8 +10629,8 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-19T19:44:55Z",
-      "last_update_days": 44,
-      "last_update_months": 1.4
+      "last_update_days": 45,
+      "last_update_months": 1.5
     },
     {
       "name": "PS5JB-JustDance-Control",
@@ -10702,7 +10663,7 @@
       "github_stars": 7,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-15T18:11:46Z",
-      "last_update_days": 48,
+      "last_update_days": 49,
       "last_update_months": 1.6
     },
     {
@@ -10736,7 +10697,7 @@
       "github_stars": 4,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-12T23:30:44Z",
-      "last_update_days": 51,
+      "last_update_days": 52,
       "last_update_months": 1.7
     },
     {
@@ -10770,7 +10731,7 @@
       "github_stars": 7,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-10T02:43:51Z",
-      "last_update_days": 54,
+      "last_update_days": 55,
       "last_update_months": 1.8
     },
     {
@@ -10804,7 +10765,7 @@
       "github_stars": 3,
       "open_issues_count": 0,
       "repository_updated_at": "2026-10-06T18:35:44Z",
-      "last_update_days": 57,
+      "last_update_days": 58,
       "last_update_months": 1.9
     },
     {
@@ -10838,7 +10799,7 @@
       "github_stars": 8,
       "open_issues_count": 0,
       "repository_updated_at": "2026-08-29T02:18:35Z",
-      "last_update_days": 97,
+      "last_update_days": 98,
       "last_update_months": 3.2
     },
     {
