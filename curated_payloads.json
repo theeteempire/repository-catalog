@@ -740,6 +740,45 @@
       "category": "Game Tools & Mods",
       "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c",
       "id": "swordpdf-ps5-mvfg-v0.8-mvfg120"
+    },
+    {
+      "name": "OnionHEN-NG",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/kadorna1/onionHEN-NG/releases/download/1.0.0/OnionHEN.elf",
+      "source": "https://github.com/kadorna1/onionHEN-NG/releases",
+      "source_direct": "https://github.com/kadorna1/onionHEN-NG/releases/download/1.0.0/OnionHEN.elf",
+      "description": "Main OnionHEN-NG v1.0.0 payload for jailbroken PS5. Fork of aydencharles/onionHEN with NG integration patches; embeds and auto-loads kstuff-ng v1.02 when kstuff is not already active. Requires a compatible kernel exploit (not included): start bundled elfldr-ps5.elf on port 9021, then send OnionHEN.elf once after each cold boot. OnionHEN then uses its private runtime loader on port 9020. Upstream warns not to run with etaHEN, CheatRunner, PHU Tools, YonCore, or Kylin Core; plugin API v0.0.3 required. GPL-3.0.",
+      "last_update": "2026-12-03",
+      "version": "1.0.0",
+      "category": "System & Jailbreak",
+      "checksum": "64555bca419d2aa5dc904bf5cb318fc7d70f6f589b9a3abf360970223d133d9d",
+      "id": "kadorna1-onionhen-ng-v1.0.0"
+    },
+    {
+      "name": "OnionHEN-NG",
+      "filename": "elfldr-ps5.elf",
+      "url": "https://github.com/kadorna1/onionHEN-NG/releases/download/1.0.0/elfldr-ps5.elf",
+      "source": "https://github.com/kadorna1/onionHEN-NG/releases",
+      "source_direct": "https://github.com/kadorna1/onionHEN-NG/releases/download/1.0.0/elfldr-ps5.elf",
+      "description": "Bundled first-hop ELF loader for OnionHEN-NG v1.0.0. Upstream quick start: run a compatible kernel exploit, start elfldr-ps5.elf on port 9021, then send OnionHEN.elf once after each cold boot. After startup, OnionHEN uses its private runtime loader on port 9020. Included as part of the OnionHEN-NG release; use the version that matches your OnionHEN-NG release. GPL-3.0.",
+      "last_update": "2026-12-03",
+      "version": "1.0.0",
+      "category": "System & Jailbreak",
+      "checksum": "9a7b836b7bdaeee4dabd7522d6a645aac58914d404ebd6efd0d9c1b6dc35fc72",
+      "id": "kadorna1-onionhen-ng-v1.0.0-elfldr"
+    },
+    {
+      "name": "OnionHEN-NG",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/kadorna1/onionHEN-NG/releases/download/1.0.0/kstuff.elf",
+      "source": "https://github.com/kadorna1/onionHEN-NG/releases",
+      "source_direct": "https://github.com/kadorna1/onionHEN-NG/releases/download/1.0.0/kstuff.elf",
+      "description": "Standalone kstuff-ng v1.02 payload bundled with OnionHEN-NG v1.0.0. OnionHEN-NG embeds/auto-loads this payload when kstuff is not already active; upstream also ships it as a standalone ELF. This is a bundled build from the OnionHEN-NG release, not the canonical EchoStretch/kstuff-ng release asset; prefer the canonical Kstuff-ng entry if you want the upstream standalone release. GPL-3.0.",
+      "last_update": "2026-12-03",
+      "version": "1.0.0",
+      "category": "System & Jailbreak",
+      "checksum": "382a33f89030858f8512e34695d77dab5f127143cf0d238847d7efd1c8d3f2ec",
+      "id": "kadorna1-onionhen-ng-v1.0.0-kstuff"
     }
   ]
 }

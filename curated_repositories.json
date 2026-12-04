@@ -1310,6 +1310,19 @@
       "payload_filename": "mvfg120.elf",
       "payload_url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/mvfg120.elf",
       "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c"
+    },
+    {
+      "name": "OnionHEN-NG",
+      "description": "HEN enabler and toolbox payload for jailbroken PS5, forked from aydencharles/onionHEN and maintained by kadorna1. The v1.0.0 stable release is based on upstream OnionHEN 1.0.0-beta2 with NG integration patches: it embeds and auto-loads kstuff-ng v1.02 when kstuff is not already active, includes elfldr-ps5.elf as the first-hop loader on port 9021, and then uses OnionHEN's private runtime loader on port 9020. Upstream notes require a compatible kernel exploit (not included), sending OnionHEN.elf once after each cold boot, and warn not to run it with etaHEN, CheatRunner, PHU Tools, YonCore, or Kylin Core. Plugin API v0.0.3 is required for plugins. GPL-3.0.",
+      "repository_url": "https://github.com/kadorna1/onionHEN-NG",
+      "category": "System & Jailbreak",
+      "author": "kadorna1",
+      "payload_available": true,
+      "version": "1.0.0",
+      "last_update": "2026-12-03",
+      "payload_filename": "OnionHEN.elf",
+      "payload_url": "https://github.com/kadorna1/onionHEN-NG/releases/download/1.0.0/OnionHEN.elf",
+      "checksum": "64555bca419d2aa5dc904bf5cb318fc7d70f6f589b9a3abf360970223d133d9d"
     }
   ]
 }
