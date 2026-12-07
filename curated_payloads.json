@@ -779,6 +779,19 @@
       "category": "System & Jailbreak",
       "checksum": "382a33f89030858f8512e34695d77dab5f127143cf0d238847d7efd1c8d3f2ec",
       "id": "kadorna1-onionhen-ng-v1.0.0-kstuff"
+    },
+    {
+      "name": "PS5-LiteJB",
+      "filename": "PS5_LiteJB_v1.0.elf",
+      "url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0/PS5_LiteJB_v1.0.elf",
+      "source": "https://github.com/Edigax/PS5-LiteJB/releases",
+      "source_direct": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0/PS5_LiteJB_v1.0.elf",
+      "description": "Installer ELF for PS5-LiteJB, an offline homescreen WebKit autoloader for jailbroken PS5. Upstream states firmware 3.00-13.60 support using Wobkot/Relapse with Poops fallback on offline 7.00-12.00. Running the installer caches the offline page and creates the PS5 LiteJB homescreen app; after reboot, the app runs the local exploit flow and loads autoload.txt payloads from USB/data or launches Payload Manager v0.6.6 when no autoload config is found. Not a kernel exploit by itself. GPL-3.0.",
+      "last_update": "2026-12-07",
+      "version": "v1.0",
+      "category": "System & Jailbreak",
+      "checksum": "c392b865874c206e7ad012585e9bd97b4964b36522edb7bc9de5a3c5af3613c4",
+      "id": "edigax-ps5-litejb-v1.0"
     }
   ]
 }
