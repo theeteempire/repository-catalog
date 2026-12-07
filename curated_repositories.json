@@ -1336,6 +1336,19 @@
       "payload_filename": "PS5_LiteJB_v1.0.elf",
       "payload_url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0/PS5_LiteJB_v1.0.elf",
       "checksum": "c392b865874c206e7ad012585e9bd97b4964b36522edb7bc9de5a3c5af3613c4"
+    },
+    {
+      "name": "onionHEN",
+      "description": "Homebrew enabler and Toolbox payload for jailbroken PS5 consoles by aydencharles (original OnionHEN). Upstream v1.0.0-beta3 (latest release, 2026-12-07) provides a ShellUI Toolbox, game patches/cheats, in-game overlay, payload management, and plugin support. It requires a jailbroken PS5 with an external elfldr listening on port 9021 for the first hop, and the user must load their own kstuff first (OnionHEN no longer bundles/starts kstuff and stops with a notice if kstuff is missing). Upstream states support for the same firmware range as v0.9.0 plus the 4.03 OTA home screen, and warns not to run with etaHEN, YonCore, Kylin Core, CheatRunner or other hotkey-injecting tools. Plugin communication requires OnionHEN plugins v0.0.3 (older v0.0.1/v0.0.2 plugins will not start). Distinct from the kadorna1/onionHEN-NG fork. GPL-3.0 license file is in the repository.",
+      "repository_url": "https://github.com/aydencharles/onionHEN",
+      "category": "System & Jailbreak",
+      "author": "aydencharles",
+      "payload_available": true,
+      "version": "v1.0.0-beta3",
+      "last_update": "2026-12-07",
+      "payload_filename": "OnionHEN.elf",
+      "payload_url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8"
     }
   ]
 }

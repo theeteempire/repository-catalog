@@ -831,6 +831,19 @@
       "category": "Game Tools & Mods",
       "checksum": "c8bde7209ca2a706da5e52a09c77343f948dbb34e36e66a1c6c6aed3e2bc0035",
       "id": "re4re43-gtaviar-v220-arabic-only"
+    },
+    {
+      "name": "onionHEN",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+      "description": "Original OnionHEN v1.0.0-beta3 payload for jailbroken PS5 by aydencharles. Homebrew enabler and Toolbox (ShellUI Toolbox, game patches/cheats, overlay, payload manager, plugin support). Requires an external elfldr on port 9021 for the first hop and your own kstuff loaded first (OnionHEN no longer bundles/starts kstuff). Upstream states support for the same firmware range as v0.9.0 plus 4.03 OTA home screen; do not run with etaHEN, YonCore, Kylin Core, CheatRunner or other hotkey injectors. OnionHEN plugins must be v0.0.3. Distinct from kadorna1/onionHEN-NG. GPL-3.0 license file in repository.",
+      "last_update": "2026-12-07",
+      "version": "v1.0.0-beta3",
+      "category": "System & Jailbreak",
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+      "id": "aydencharles-onionhen-v1.0.0-beta3"
     }
   ]
 }
