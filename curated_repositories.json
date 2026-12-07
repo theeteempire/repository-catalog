@@ -1235,16 +1235,16 @@
     },
     {
       "name": "Kstuff-ng",
-      "description": "Kernel patch payload for jailbroken PS5 and a redesigned continuation of kstuff, based on sleirsgoevy's bd-jb work. It installs kernel and ShellCore patches, adds an FPKG manager with mount and resume handling, and includes an r0gdb/GDB stub plus a ShellUI patch. Upstream release notes claim firmware 1.00-13.60 support; v1.02 adds Devkit/Testkit support and fixes a v1.01 SELF-launch regression. Unsupported firmware is rejected. Load it with an ELF payload loader that supplies payload arguments, such as elfldr. GPL-3.0; the repository has no README, so the release notes and source are the available documentation. Prioritized permanently in this catalog.",
+      "description": "Kernel patch payload for jailbroken PS5 and a redesigned continuation of kstuff, based on sleirsgoevy's bd-jb work. It installs kernel and ShellCore patches, adds an FPKG manager with mount and resume handling, and includes an r0gdb/GDB stub plus a ShellUI patch. Upstream release notes claim firmware 1.00-13.60 support. v1.04 (labelled 1.04 Beta upstream) speeds up startup and FPKG patch installation, fixes a kernel panic that could occur when launching kstuff, improves rest-mode/game-loading/ShellUI patching stability, fixes occasional app.db patch failures, and adds bounds checks for SELF, RIF and legacy EEKPFS handling. Unsupported firmware is rejected. Load it with an ELF payload loader that supplies payload arguments, such as elfldr. GPL-3.0; the repository has no README, so the release notes and source are the available documentation. Upstream recommended startup order: kstuff-ng -> shadowmountplus -> nanodns -> ftpsrv. Prioritized permanently in this catalog.",
       "repository_url": "https://github.com/EchoStretch/kstuff-ng",
       "category": "System & Jailbreak",
       "author": "EchoStretch",
       "payload_available": true,
-      "version": "v1.02",
-      "last_update": "2026-12-02",
+      "version": "v1.04",
+      "last_update": "2026-12-04",
       "payload_filename": "kstuff.elf",
-      "payload_url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
-      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c"
+      "payload_url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
     },
     {
       "name": "GTA VI Arabic Patch",
@@ -1261,29 +1261,29 @@
     },
     {
       "name": "LPZ Framegen",
-      "description": "Frame-generation payload for GTA VI (PPSA38500) on a jailbroken base PS5 (Fat or Slim; PS5 Pro is not supported). It keeps the game's locked 30 FPS rendering and inserts a MihawkGen-generated frame between real frames so the display receives 60 FPS, with a Guard pass that checks generated pixels against the game's own motion vectors and depth, replacing wrong pixels and keeping the HUD, minimap and subtitles sharp. Tested on firmware 13.60 with GTA VI PPSA38500 v01.002.001; other regions and game versions are untested and will most likely not work. Requires kstuff, elfldr on port 9021 and PS5 Payload Manager autoload, loaded after kstuff and elfldr, with the console restarted and the game started only after the payload; a 60 Hz display with HDR off is required, and another FPS unlocker must not run at the same time. Menu is L1+R1+Right, toggle L1+R1+Left; settings and logs live under /data/lpz/. v1.3.1 fixes a freeze when VI-Patch \"Skip intro logos\" is used, makes game-close handling safer, and cleans up the FPS counter; see upstream release notes for full v1.3/v1.3.1 changes. GPL-3.0-or-later; MihawkGen is by Mihawk.",
+      "description": "Frame-generation payload for GTA VI (PPSA38500) on a jailbroken base PS5 (Fat or Slim; PS5 Pro is not supported). It keeps the game's locked 30 FPS rendering and inserts a MihawkGen-generated frame between real frames so the display receives 60 FPS, with a Guard pass that checks generated pixels against the game's own motion vectors and depth, replacing wrong pixels and keeping the HUD, minimap and subtitles sharp. Tested on firmware 13.60 with GTA VI PPSA38500 v01.002.001; other regions and game versions are untested and will most likely not work. Requires kstuff, elfldr on port 9021 and PS5 Payload Manager autoload, loaded after kstuff and elfldr, with the console restarted and the game started only after the payload; a 60 Hz display with HDR off is required, and another FPS unlocker must not run at the same time. Menu is L1+R1+Right, toggle L1+R1+Left; settings and logs live under /data/lpz/. v1.3.5 fixes the v1.3.4 default-resolution regression (4K is the default output again; 1080p/1440p/Auto remain beta options), pauses frame generation around rest mode so the console can sleep and resume with the game open, and fixes half-rate output after switching from HDR to SDR. GPL-3.0-or-later; MihawkGen is by Mihawk.",
       "repository_url": "https://github.com/Lilpez/LPZ-Framegen",
       "category": "Game Tools & Mods",
       "author": "Lilpez",
       "payload_available": true,
-      "version": "v1.3.1",
-      "last_update": "2026-12-02",
+      "version": "v1.3.5",
+      "last_update": "2026-12-07",
       "payload_filename": "lpz_framegen.elf",
-      "payload_url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.1/lpz_framegen.elf",
-      "checksum": "7d9d2e454d90d6eb76488b67c1369942edaff8e829d6737ef3fbf8db7bb74ae5"
+      "payload_url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.5/lpz_framegen.elf",
+      "checksum": "ef7e82cfd308cb46c58ec71bcfb7a8aa98c257392b0a438bc64c92999ccbfcaa"
     },
     {
       "name": "GTAVIAR",
-      "description": "Unofficial Arabic localization payloads for GTA VI on a jailbroken/modded PS5, published by re4re43. The project distributes direct ELF release assets through GitHub Releases; the repository itself contains only minimal README instructions. Upstream usage: close GTA VI, open Payload Manager on the local network, upload/load the chosen ELF, then launch GTA VI; for updates, close the game, load the new ELF, and relaunch. The releases include multiple variants with different scopes (for example, all-in-one, weather-only, 60 FPS integrated, and LPZ-compatible builds), so users should read the specific release notes before choosing an asset. No source code, license, supported firmware range, or tested game build list is published in the repository metadata; treat compatibility claims as release-specific and unverified beyond the published asset names/notes. Independent project, not affiliated with Rockstar Games or Take-Two Interactive.",
+      "description": "Unofficial Arabic localization payloads for GTA VI on a jailbroken/modded PS5, published by re4re43. Release 220 provides five direct ELF variants: Arabic Only (standard Arabic localization without extra patches), 60FPS + CloseFix + DynamicWeather, CloseFix + DynamicWeather, 60FPS + CloseFix + DynamicWeather + FirstPerson (toggle with R3 + D-Pad Right while walking), and a Leonida themed variant that requires ps5debug-NG to be loaded separately first. Upstream usage: close GTA VI, open Payload Manager on the local network, upload/load the chosen ELF, then launch GTA VI; for updates, close the game, load the new ELF, and relaunch. The repository contains minimal README instructions and distributes assets through GitHub Releases. No source code, license, supported firmware range, or tested game build list is published in the repository metadata; treat compatibility claims as release-specific and unverified beyond the published asset names/notes. Independent project, not affiliated with Rockstar Games or Take-Two Interactive.",
       "repository_url": "https://github.com/re4re43/GTAVIAR",
       "category": "Game Tools & Mods",
       "author": "re4re43",
       "payload_available": true,
-      "version": "6",
-      "last_update": "2026-12-02",
-      "payload_filename": "GTA_AR_all.elf",
-      "payload_url": "https://github.com/re4re43/GTAVIAR/releases/download/6/GTA_AR_all.elf",
-      "checksum": "7740e873bb11e1e43e0510af28174d635af7367b3828b5868622024685b82190"
+      "version": "220",
+      "last_update": "2026-12-07",
+      "payload_filename": "GTA_VI_AR_fsha220_Arabic_Only.elf",
+      "payload_url": "https://github.com/re4re43/GTAVIAR/releases/download/220/GTA_VI_AR_fsha220_Arabic_Only.elf",
+      "checksum": "c8bde7209ca2a706da5e52a09c77343f948dbb34e36e66a1c6c6aed3e2bc0035"
     },
     {
       "name": "ShadowMountPlus",
@@ -1300,16 +1300,16 @@
     },
     {
       "name": "ps5-mvfg",
-      "description": "Frame-generation payload for PS5 games on jailbroken PS5 consoles by Swordpdf (private research). It injects motion-vector frame generation (MOTION/FSR3/HYBRID modes) and Lossless Scaling-based LSFG into supported games; upstream README documents 40->120 FPS on PS5 Pro and 30->60 with LSFG, with base PS5 support for specific builds/configurations. v0.8 notes the recommended PS5 Pro auto-launcher as auto-mvfg120.elf and includes baseps5/lsfg60/fwprobe variants. It requires your own Lossless Scaling 3.2.2.0 Lossless.dll at /data/ps5-lsfg/Lossless.dll for LSFG modes, and ShadowMount+ may be needed depending on /data access. Upstream states game/firmware-specific hooks and calibration (tested primarily against PPSA38500) and HDR/base-PS5 coverage varies by version; read release notes before use. GPL-3.0-or-later.",
+      "description": "Frame-generation payload for supported PS5 games on jailbroken PS5 and PS5 Pro consoles by Swordpdf (private research). v0.9 ships one file for both consoles and keeps PSSR enabled on PS5 Pro (PSSR at 35% render, with motion vectors read from PSSR's own frame); it injects motion-vector frame generation (MOTION/FSR3/LSFG) and supports live output/render resolution changes, HDR/SDR UI masks taken from the game's own UI layer, presets (AUTO/QUALITY/PERFORMANCE) and anti-lag. Upstream recommends auto-mvfg120.elf as the auto-launcher for PS5 and PS5 Pro, with mvfg120.elf for a single launch and fwprobe.elf for diagnostics. Requires your own Lossless Scaling 3.2.2.0 Lossless.dll (7,521,280 bytes) at /data/ps5-lsfg/Lossless.dll even for MOTION/FSR3, and ShadowMount+ if logs do not appear under /data/ps5-framegen-logs/. Upstream reports game/firmware-specific hooks and calibration (primarily PPSA38500); v0.9 was tested on PS5 Pro 13.00 SDR/HDR, while base-PS5 testers ran test builds on 11.60/12.02/13.60 and the exact v0.9 file was not run on a base PS5. Known FSR3 and fast-pan limitations are documented upstream. GPL-3.0-or-later.",
       "repository_url": "https://github.com/Swordpdf/ps5-mvfg",
       "category": "Game Tools & Mods",
       "author": "Swordpdf",
       "payload_available": true,
-      "version": "v0.8",
-      "last_update": "2026-12-02",
-      "payload_filename": "mvfg120.elf",
-      "payload_url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/mvfg120.elf",
-      "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c"
+      "version": "v0.9",
+      "last_update": "2026-12-04",
+      "payload_filename": "auto-mvfg120.elf",
+      "payload_url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
     },
     {
       "name": "OnionHEN-NG",
