@@ -1,9 +1,9 @@
 {
   "name": "Repository Catalog",
   "schema_version": 2,
-  "generated_at": "2026-12-07T22:47:34+00:00",
+  "generated_at": "2026-12-07T22:58:11+00:00",
   "source": "https://raw.githubusercontent.com/nexgen999/PS5-Repository-List/main/json/repos-database.json",
-  "count": 737,
+  "count": 738,
   "payload_count": 806,
   "icons_url": "https://theeteempire.github.io/repository-catalog/icons.json",
   "repositories": [
@@ -1977,7 +1977,7 @@
       "payload_url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "icon_key": "e802430190357ad25547fb2f90eca0c23b93f59e4be689c6982778714c1ac23e",
-      "github_stars": 985,
+      "github_stars": 986,
       "open_issues_count": 34,
       "repository_updated_at": "2026-12-05T00:31:07Z",
       "last_update_days": 2,
@@ -2034,7 +2034,7 @@
       "payload_url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.6.1/webkit-autoloader-installer_v0.6.1.elf",
       "icon_key": "e802430190357ad25547fb2f90eca0c23b93f59e4be689c6982778714c1ac23e",
       "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
-      "github_stars": 1861,
+      "github_stars": 1863,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-07T17:53:09Z",
       "last_update_days": 14,
@@ -3462,7 +3462,7 @@
       "payload_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
       "checksum": "a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629",
       "github_stars": 1707,
-      "open_issues_count": 5,
+      "open_issues_count": 6,
       "repository_updated_at": "2026-12-07T20:47:14Z",
       "last_update_days": 0,
       "last_update_months": 0.0
@@ -3920,7 +3920,7 @@
       "last_update": "2026-11-11",
       "icon_key": "373f66e70746d5e1f2994003cbb84be7933850000ba2eec330347f622eb2719f",
       "github_stars": 6,
-      "open_issues_count": 279,
+      "open_issues_count": 280,
       "repository_updated_at": "2026-11-11T00:17:25Z",
       "last_update_days": 26,
       "last_update_months": 0.9
@@ -6554,7 +6554,7 @@
       "icon_key": "6986b184787075bf5c998f31c0748129fc6058b40ce9b21c5ceebd3a512234d8",
       "github_stars": 58,
       "open_issues_count": 43,
-      "repository_updated_at": "2026-12-07T22:44:26Z"
+      "repository_updated_at": "2026-12-07T22:53:41Z"
     },
     {
       "name": "MedievalTennis",
@@ -7162,19 +7162,6 @@
       "repository_updated_at": "2026-10-23T17:38:55Z",
       "last_update_days": 45,
       "last_update_months": 1.5
-    },
-    {
-      "name": "Hookshot PS5",
-      "description": "Native PS5 port of Hookshot, the static recompilation of the Nintendo Switch 2 version of The Legend of Zelda: Ocarina of Time, running as title PPSA99024 on Mesa RADV from the author's PS5_Vulkan and PS5_PayloadSDK projects. Built on a Linux PC (or WSL 2) from your own game dump at program 0400486024DEC000 with update v131072; the only release is a beta that ships build scripts, not a ready-made title, and no game files or keys are included. The author reports a first boot on a PS5 Pro at 33-40 fps in Kokiri Forest, while Hyrule Castle Town can still run out of memory.",
-      "repository_url": "https://github.com/mihawk-99/PS5_Hookshot",
-      "category": "Gaming & Media",
-      "author": "mihawk-99",
-      "payload_available": false,
-      "version": "ps5-v0.1.0-beta.1",
-      "last_update": "2026-11-10",
-      "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "last_update_days": 27,
-      "last_update_months": 0.9
     },
     {
       "name": "Kraken Mount",
@@ -8067,7 +8054,7 @@
       "payload_url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0/PS5_LiteJB_v1.0.elf",
       "checksum": "c392b865874c206e7ad012585e9bd97b4964b36522edb7bc9de5a3c5af3613c4",
       "icon_key": "10558ebdf3308f7532ba3264c29fc6f6ae2e870e52816b1443091ac6f503e5b0",
-      "github_stars": 89,
+      "github_stars": 92,
       "open_issues_count": 1,
       "repository_updated_at": "2026-12-07T21:42:24Z",
       "last_update_days": 0,
@@ -8085,6 +8072,32 @@
       "github_stars": 0,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-07T21:54:32Z"
+    },
+    {
+      "name": "P5KG",
+      "description": "Fast native PS5 package tool for Linux and Windows: browse, verify, extract and convert FPKG packages and .ffpkg/.exfat game images",
+      "repository_url": "https://github.com/metric-vac/P5KG",
+      "category": "PS5 Auto-discovered",
+      "author": "metric-vac",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-07",
+      "icon_key": "415c37f91e80854f0c83945655c9ed02e9fd919f3a7187c37a1124161dbcc8c7",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-07T21:50:34Z"
+    },
+    {
+      "name": "myps5payloads",
+      "description": "Automatically discovered PS5-related GitHub repository.",
+      "repository_url": "https://github.com/tojala1998/myps5payloads",
+      "category": "PS5 Auto-discovered",
+      "author": "tojala1998",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-07",
+      "icon_key": "5b5ba9a6645661c3857972b5aa9952462c076316a503a43308d4b083331969a0",
+      "github_stars": 0,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-07T21:42:51Z"
     },
     {
       "name": "payload-repo — barquillo",
@@ -8181,19 +8194,6 @@
       "repository_updated_at": "2026-12-07T21:35:58Z"
     },
     {
-      "name": "P5KG",
-      "description": "Fast native PS5 package tool for Linux and Windows: browse, verify, extract and convert FPKG packages and .ffpkg/.exfat game images",
-      "repository_url": "https://github.com/metric-vac/P5KG",
-      "category": "PS5 Auto-discovered",
-      "author": "metric-vac",
-      "discovery_source": "GitHub repository search",
-      "discovered_at": "2026-12-07",
-      "icon_key": "415c37f91e80854f0c83945655c9ed02e9fd919f3a7187c37a1124161dbcc8c7",
-      "github_stars": 0,
-      "open_issues_count": 0,
-      "repository_updated_at": "2026-12-07T21:50:34Z"
-    },
-    {
       "name": "PLM-Repository",
       "description": "HiddenKernel repository for PS5 Payload Manager",
       "repository_url": "https://github.com/hiddenkernellab/PLM-Repository",
@@ -8288,7 +8288,7 @@
       "icon_key": "76b2ebe0335f58b4ea30809f5a0417749f4ac5065eb9f2956489b4b003c9fe82",
       "github_stars": 1,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-12-07T20:33:18Z"
+      "repository_updated_at": "2026-12-07T22:52:04Z"
     },
     {
       "name": "gha-ps5-payload-dev-toolchain",
@@ -8416,7 +8416,7 @@
       "icon_key": "60f1a7e4f4fc82cc3fc6585a1d6f783d274a74a5ab3151064b7e8721745a4e2d",
       "github_stars": 1,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-12-07T22:42:48Z"
+      "repository_updated_at": "2026-12-07T22:53:38Z"
     },
     {
       "name": "longshot-oberon",
@@ -8468,7 +8468,7 @@
       "icon_key": "25281ba0a7bb75e604ce055d3e81f8af022ff81602047a2bf843b46717c409c1",
       "github_stars": 0,
       "open_issues_count": 0,
-      "repository_updated_at": "2026-12-07T19:41:39Z"
+      "repository_updated_at": "2026-12-07T22:53:13Z"
     },
     {
       "name": "ps5-discord-ng",
@@ -8656,8 +8656,8 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-12-07",
       "icon_key": "38fd12a2f2ac56433007454033b671459ccc75981edc1b85d9c10f69a1d8969d",
-      "github_stars": 214,
-      "open_issues_count": 16,
+      "github_stars": 215,
+      "open_issues_count": 18,
       "repository_updated_at": "2026-12-07T20:40:41Z"
     },
     {
@@ -8845,8 +8845,8 @@
       "discovered_at": "2026-12-07",
       "icon_key": "ce7eafcc5787c7c4ceefef69021e4acba767ade30adde353463f8ec0bad5ca02",
       "github_stars": 352,
-      "open_issues_count": 45,
-      "repository_updated_at": "2026-12-07T22:29:12Z"
+      "open_issues_count": 35,
+      "repository_updated_at": "2026-12-07T22:51:03Z"
     },
     {
       "name": "viceonline-server",
@@ -8965,7 +8965,7 @@
       "version": "v0.4-13.60.4",
       "last_update": "2026-11-28",
       "checksum": "abf3c18274acd01fc270dda23db5679da7444937c169accaccd1bbed7cc065c3",
-      "github_stars": 23,
+      "github_stars": 24,
       "open_issues_count": 2,
       "repository_updated_at": "2026-12-07T14:15:36Z",
       "last_update_days": 9,
@@ -9082,6 +9082,19 @@
       "last_update_months": 0.0
     },
     {
+      "name": "PS5-60FPS-Patch-For-GTAVI",
+      "description": "A patch that unlocks a smooth 60FPS performance mode in GTA VI on PlayStation 5 consoles.",
+      "repository_url": "https://github.com/surgeprinceleap22/PS5-60FPS-Patch-For-GTAVI",
+      "category": "PS5 Auto-discovered",
+      "author": "surgeprinceleap22",
+      "discovery_source": "GitHub repository search",
+      "discovered_at": "2026-12-07",
+      "icon_key": "9eb248f94dc9dd594166d4f6e58dc1cc2e2041a00d2b43677b0cce99af5250bf",
+      "github_stars": 1,
+      "open_issues_count": 0,
+      "repository_updated_at": "2026-12-07T22:42:49Z"
+    },
+    {
       "name": "PS5-GTAVI-Emulation",
       "description": "An experimental PlayStation 5 emulation project focused on exploring the possibility of running Grand Theft Auto VI on Windows-based PCs.",
       "repository_url": "https://github.com/Planetaalternator/PS5-GTAVI-Emulation",
@@ -9103,7 +9116,7 @@
       "discovery_source": "GitHub repository search",
       "discovered_at": "2026-12-07",
       "icon_key": "212af449392c2dee77170575aa3bedb6ada197bb94802024f7a933532bc32192",
-      "github_stars": 63809,
+      "github_stars": 63808,
       "open_issues_count": 1812,
       "repository_updated_at": "2026-12-07T22:42:47Z"
     },
@@ -11109,7 +11122,7 @@
       "discovery_source": "Bluesky public search",
       "discovered_at": "2026-12-07",
       "icon_key": "4b4b9e62ee9caf71dd448e812a902b296f6003afee6f870801a0784f56399122",
-      "github_stars": 5,
+      "github_stars": 6,
       "open_issues_count": 0,
       "repository_updated_at": "2026-12-06T18:24:33Z"
     }
