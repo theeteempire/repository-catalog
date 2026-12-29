@@ -160,15 +160,15 @@
     {
       "name": "PS5 Linux Loader",
       "filename": "ps5-linux-loader.elf",
-      "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
+      "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
       "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
-      "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
-      "description": "Loader payload for running Linux on PS5.",
-      "version": "v2.5",
-      "last_update": "2026-09-05",
+      "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
+      "description": "Linux loader for PS5 Phat, Slim and Pro. v2.6 adds listed 11.xx, 12.xx and 13.xx support and PS5 Pro fixes; see upstream firmware list for exact versions. No 14.xx support documented.",
+      "version": "v2.6",
+      "last_update": "2026-12-28",
       "category": "Linux & Development",
       "id": "ps5-linux-loader-v2.5",
-      "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49"
+      "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36"
     },
     {
       "name": "Pegasus DL",
@@ -626,15 +626,15 @@
     },
     {
       "name": "ps5debug-NG",
-      "filename": "ps5debug-NG_v1.3.2.elf",
-      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.2/ps5debug-NG_v1.3.2.elf",
+      "filename": "ps5debug-NG_v1.3.5.elf",
+      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
       "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
-      "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.2/ps5debug-NG_v1.3.2.elf",
-      "description": "Stable v1.3.2 debugger payload for jailbroken PS5. It runs a TCP command server inside SceShellCore for process inspection, memory read/write, breakpoints and watchpoints, kernel memory access, scanning and ELF injection; wire-compatible with ps5debug 1.0b5. Send with an ELF loader such as elfldr/etaHEN before connecting a client on port 744. Upstream lists firmware families 3.xx-13.xx as fully verified; this exact asset was verified against the published SHA256.",
-      "last_update": "2026-09-23",
-      "version": "1.3.2",
+      "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
+      "description": "Debugger payload for jailbroken PS5; v1.3.5 improves stability and watchpoints on firmware 14.00–14.42. Retail PS5 executable sections on 14.xx have restricted access; see upstream release notes. Requires a compatible ELF loader.",
+      "last_update": "2026-12-27",
+      "version": "1.3.5",
       "category": "Utilities & Tools",
-      "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
+      "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1",
       "id": "pharaoh2k-ps5debug-ng-v1.3.2"
     },
     {
