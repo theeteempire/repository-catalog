@@ -300,12 +300,16 @@
     },
     {
       "name": "PS5 Linux Loader",
-      "description": "Linux loader for PS5.",
+      "description": "Linux loader for PS5 Phat, Slim and Pro. v2.6 adds listed 11.xx, 12.xx and 13.xx support and PS5 Pro fixes; see upstream firmware list for exact versions. No 14.xx support documented.",
       "repository_url": "https://github.com/ps5-linux/ps5-linux-loader",
       "category": "Linux & Development",
       "author": "ps5-linux",
-      "version": "v2.5",
-      "last_update": "2026-09-05"
+      "version": "v2.6",
+      "last_update": "2026-12-28",
+      "payload_available": true,
+      "payload_filename": "ps5-linux-loader.elf",
+      "payload_url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
+      "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36"
     },
     {
       "name": "ProsperoTube",
@@ -1212,16 +1216,16 @@
     },
     {
       "name": "ps5debug-NG",
-      "description": "Debugger payload for jailbroken PS5 consoles by OSR (OpenSourcereR), hosted at Pharaoh2k/ps5debug-NG after the upstream rename. It injects a userland TCP command server into SceShellCore for process enumeration, memory read/write, breakpoints and watchpoints, kernel memory access, scanning, RPC and ELF loading. The wire protocol is compatible with ps5debug 1.0b5: commands use TCP port 744, async debug packets 755, kernel-log forwarding 3232 and UDP discovery 1010. Requires a jailbroken console and an ELF loader such as elfldr from etaHEN; the upstream README lists firmware families 3.xx through 13.xx as fully verified. GPL-3.0.",
+      "description": "Debugger payload for jailbroken PS5; v1.3.5 improves stability and watchpoints on firmware 14.00–14.42. Retail PS5 executable sections on 14.xx have restricted access; see upstream release notes. Requires a compatible ELF loader.",
       "repository_url": "https://github.com/Pharaoh2k/ps5debug-NG",
       "category": "Utilities & Tools",
       "author": "Pharaoh2k",
       "payload_available": true,
-      "version": "1.3.2",
-      "last_update": "2026-09-23",
-      "payload_filename": "ps5debug-NG_v1.3.2.elf",
-      "payload_url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.2/ps5debug-NG_v1.3.2.elf",
-      "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3"
+      "version": "1.3.5",
+      "last_update": "2026-12-27",
+      "payload_filename": "ps5debug-NG_v1.3.5.elf",
+      "payload_url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
+      "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1"
     },
     {
       "name": "Kstuff-ng",
@@ -1349,6 +1353,45 @@
       "payload_available": false,
       "version": "01.000.003 (Alpha 1.2)",
       "last_update": "2026-12-21"
+    },
+    {
+      "name": "ps5upload",
+      "description": "PS5 file transfer and console management helper for the companion PS5Upload app. v14.0.14 improves transfer and management; new 14.xx functions are not verified on real hardware according to the release notes.",
+      "repository_url": "https://github.com/phantomptr/ps5upload",
+      "category": "Networking & Servers",
+      "author": "phantomptr",
+      "version": "v14.0.14",
+      "last_update": "2026-12-28",
+      "payload_available": true,
+      "payload_filename": "ps5upload-14.0.14.elf",
+      "payload_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
+      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f"
+    },
+    {
+      "name": "garlic-savemgr",
+      "description": "PS5 save manager with web UI, local and cloud backups, Save DB imports and 16 languages. v2.0.12 rebuilds with the updated SDK; no new firmware range is claimed.",
+      "repository_url": "https://github.com/earthonion/garlic-savemgr",
+      "category": "File & Package Management",
+      "author": "earthonion",
+      "version": "v2.0.12",
+      "last_update": "2026-12-28",
+      "payload_available": true,
+      "payload_filename": "garlic-savemgr.elf",
+      "payload_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
+      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc"
+    },
+    {
+      "name": "NeoEnabler",
+      "description": "PS4 Pro mode patch manager for PS4 games on PS5. v0.8.1 adds firmware 14.42 support with compatible PS Patch System; some patches require ASLR-disabled kstuff. See upstream release notes.",
+      "repository_url": "https://github.com/gasb07/NeoEnabler",
+      "category": "Utilities & Tools",
+      "author": "gasb07",
+      "version": "v0.8.1",
+      "last_update": "2026-12-27",
+      "payload_available": true,
+      "payload_filename": "neo-manager.elf",
+      "payload_url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d"
     }
   ]
 }
