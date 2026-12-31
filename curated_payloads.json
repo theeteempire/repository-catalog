@@ -844,6 +844,19 @@
       "category": "System & Jailbreak",
       "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
       "id": "aydencharles-onionhen-v1.0.0-beta3"
+    },
+    {
+      "name": "ps5-hltb — heydemoura",
+      "filename": "hltb.elf",
+      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb.elf",
+      "source": "https://github.com/heydemoura/ps5-hltb/releases",
+      "source_direct": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb.elf",
+      "description": "Adds HowLongToBeat completion estimates to the PS5 Game Hub. v0.3.0 supports localized and logo-artwork game titles and background refresh. Tested on firmware 13.60; 12.20 was tested on v0.2.0 only, and other firmware is untested. hltb.elf is the main payload; hltb-query.elf is a separate optional diagnostic. Uses the unofficial HowLongToBeat website API.",
+      "last_update": "2026-12-30",
+      "version": "v0.3.0",
+      "category": "Utilities & Tools",
+      "checksum": "42130381e5e9c82c2a924bf8b819810f9cd10c750b65d778b20951ff1ae30264",
+      "id": "heydemoura-ps5-hltb-main"
     }
   ]
 }
